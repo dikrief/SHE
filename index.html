@@ -84,7 +84,7 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #sq dt{font:900 clamp(62px,10.5vw,168px)/1 var(--serif)}#sq dd{margin:0;font-size:clamp(23px,2.7vw,40px);font-weight:300}
 </style>
 <section id="sq"><div class="w"><dl><div class="x"><dt dir="ltr">SHE²</dt><dd>השיטה.</dd></div><div class="x"><dt dir="ltr">I AM²</dt><dd>הרגע שבו את נותנת לייצוג הדיגיטלי שלך שם וקול&nbsp;משלה.</dd></div></dl>
-<div class="lb"><h3>תמיד יודעות מי&nbsp;מדברת.</h3><p><b>מיכל אנסקי</b><span>מיכל&nbsp;עצמה</span></p><p><b>מיכל אנסקי²</b><span>הייצוג הדיגיטלי של מיכל&nbsp;אנסקי</span></p><small>הסימון במילים נשאר גלוי לאורך כל הסרטון. בשיחה קולית האווטאר מזדהה בקול כבר&nbsp;בהתחלה.</small></div></div></section>
+<div class="lb"><h3>תמיד יודעות מי&nbsp;מדברת.</h3><p><b>מיכל אנסקי</b><span>מיכל&nbsp;עצמה</span></p><p><b>מיכל אנסקי²</b><span>הייצוג הדיגיטלי של מיכל&nbsp;אנסקי</span></p><small>כך גם אצל עדי, ואצל כל&nbsp;משתתפת.<br>הסימון במילים נשאר גלוי לאורך כל הסרטון, גם בקטע קצר שמשתפים&nbsp;בנפרד.<br>בשיחה קולית האווטאר מזדהה בקול כבר&nbsp;בהתחלה.<br>לא צריך להכיר את הסימן ² כדי לדעת עם מי&nbsp;מדברים.</small></div></div></section>
 <style>
 #bring{background:var(--cream);padding-block:clamp(80px,10vw,150px)}
 #bring ol{list-style:none;margin:clamp(24px,3vw,44px) 0;padding:0;border-bottom:2px solid var(--ink)}
@@ -196,12 +196,12 @@ const go=n=>{const k=calm.matches?1:clamp((n-t0)/700);$('num').textContent=Math.
 
 /* bootcamp: two days on a dot clock. [day, minutes, word, line, bg, fg, lit, outputs done] */
 const K=[[0,599,'24 שעות.','בואי ל־24 שעות במעבדה שלנו\nלבעלות\u00a0עסקים.','olive','cream','gold',0,'רגע לפני'],
-[1,600,'להקשיב.','סביב שולחן אחד, כל אחת משמיעה הודעה קולית שהביאה מהבית.\nלפעמים דווקא מי שפוגשת אותך בפעם הראשונה שומעת מיד מה כל כך מיוחד בדרך שבה את מספרת\u00a0סיפור.','deep','cream','gold',0,'בבוקר הראשון'],
+[1,600,'להקשיב.','פותחות בשאלה: איך מלמדים אווטאר לדבר בקול\u00a0שלך?\nסביב שולחן אחד, כל אחת משמיעה הודעה קולית שהביאה מהבית.\nלפעמים דווקא מי שפוגשת אותך בפעם הראשונה שומעת מיד מה כל כך מיוחד בדרך שבה את מספרת\u00a0סיפור.','deep','cream','gold',0,'בבוקר הראשון'],
 [1,780,'לזקק.','מה את יודעת היום שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין?\nמתוך מה שכתבת, אמרת ויצרת נבחר את המילים והרעיונות שתרצי לתת לאווטאר\u00a0שלך.','olive','cream','gold',0,'אחר הצהריים'],
 [1,1020,'ליצור.','מקליטות, מצלמות, כותבות. ואז, בפעם הראשונה, את פוגשת את האווטאר שלך על\u00a0המסך.\nיש משפט שבחיים לא היית אומרת ככה? עוצרות\u00a0ומדייקות.','deep','cream','gold',1,'בערב'],
 [1,1095,'לנשום.','מכינות יחד ארוחת ערב ממה שהגיע הבוקר\u00a0מהשוק.\nאחר כך מדורה, שיחות וזמן\u00a0לעצמך.','olive','cream','gold',1,'סביב השולחן'],
 [2,480,'לנסות.','חוזרות לשאלה של הלקוחה. עכשיו האווטאר שלך עונה לה\u00a0בסרטון.\nהאם את מזהה את עצמך בתשובה, ומוכנה לעמוד\u00a0מאחוריה?','lilac','ink','ink',2,'למחרת בבוקר'],
-[2,900,'I\u00a0AM²','נכנסת אחת.\nיצאת\u00a0בריבוע.','deep','cream','gold',3,'']];
+[2,900,'I\u00a0AM²','נכנסת אחת. יצאת\u00a0בריבוע.\nושבוע אחרי, תשאלו זו את זו: נו, מה הריבוע שלך כבר יודע\u00a0לעשות?','deep','cream','gold',3,'']];
 $('csr').innerHTML=K.map(k=>`<li>${k[0]?`יום ${k[0]}, ${(k[1]/60|0)}:${String(k[1]%60).padStart(2,'0')}. `:''}${k[2]} ${k[3]}</li>`).join('');
 let ki=-1,GM=null,cs=null,CT='',CK=null;
 const glyphs=em=>{const o={},q=8;for(const g of '0123456789:'){const w=Math.round(em*(g===':'?.3:.58)),h=Math.round(em*.8),c=document.createElement('canvas');c.width=w*q;c.height=h*q;const x=c.getContext('2d',{willReadFrequently:true});x.font=`900 ${em*q}px Heebo,Arial,sans-serif`;x.textAlign='center';x.fillText(g,w*q/2,h*q*.95);const d=x.getImageData(0,0,w*q,h*q).data,m=new Float32Array(w*h);for(let j=0;j<h*q;j++)for(let i=0;i<w*q;i++)m[(j/q|0)*w+(i/q|0)]+=d[(j*w*q+i)*4+3]/255/q/q;o[g]={w,h,m}}return o};
