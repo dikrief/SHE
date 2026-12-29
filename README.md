@@ -1,3 +1,3 @@
-# SHE²
+# I AM²
 
-דף הנחיתה של בוטקאמפ SHE².
+24-Hour Avatar Bootcamp
