@@ -180,15 +180,13 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #price{background:var(--lilac);padding-block:clamp(80px,10vw,150px)}
 #price .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px 6vw;align-items:center}
 #sum{font:900 clamp(84px,12.2vw,185px)/.95 var(--serif);letter-spacing:.01em;display:flex;align-items:baseline;gap:.12em}#sum small{font-size:.38em}
-#was{font-size:clamp(22px,2.4vw,32px);min-height:1.6em}#was s{text-decoration-thickness:2px}
+#was{font-size:clamp(22px,2.4vw,32px);min-height:1.6em}
 #price .r{display:flex;flex-direction:column;align-items:flex-start;gap:20px;font-size:21px}#price .big{margin-bottom:.25em}#price h3{font-size:clamp(30px,3.2vw,46px)}
-#cp{display:flex;align-items:center;gap:16px;background:none;border:2.5px solid var(--ink);padding:14px 24px;min-height:70px;color:var(--ink);text-align:start;transition:background .3s,color .3s}
-#cp b{font:900 clamp(24px,2.4vw,32px)/1 var(--serif);letter-spacing:.04em}#cp[aria-pressed=true]{background:var(--ink);color:var(--lilac);border-style:solid}
 #price .btn{background:var(--ink);color:var(--cream)}
 @media(max-width:760px){#price .g{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="price"><div class="w g"><div><h2 class="big">העלות</h2><div id="sum"><span id="num" dir="ltr">5,500</span><small>ש"ח</small></div><p style="font-size:clamp(24px,2.4vw,34px);font-weight:800;margin-bottom:10px">+&nbsp;מע"מ</p><p id="was" aria-live="polite">היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span></p></div>
-<div class="r"><h3>10% הנחה עם קוד&nbsp;קופון</h3><button type="button" id="cp" aria-pressed="false"><b dir="ltr">2027newme</b><span id="cpt">לחצי להפעלה</span></button><p>התשלום רק אחרי שהתקבלת.<br>הפעלת את הקוד? הוא יצורף&nbsp;למועמדות.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div></section>
+<section id="price"><div class="w g"><div><h2 class="big">העלות</h2><div id="sum"><span id="num" dir="ltr">5,500</span><small>ש"ח</small></div><p style="font-size:clamp(24px,2.4vw,34px);font-weight:800;margin-bottom:10px">+&nbsp;מע"מ</p><p id="was">היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span></p></div>
+<div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div></section>
 <section id="faq" class="w"><h2 class="big">לפני&nbsp;שאת&nbsp;אורזת</h2><div>
 <details open><summary>צריך לדעת AI?</summary><p>לא.<br>אנחנו שואלות על הרמה שלך כדי להרכיב קבוצה שמתקדמת&nbsp;יחד.</p></details>
 <details><summary>בוטקאמפ? זה קשוח?</summary><p>רק בקצב.<br>עובדות מרוכז, עוצרות לנשום ולאכול טוב, ואף אחת לא נשארת&nbsp;מאחור.</p></details>
@@ -209,13 +207,8 @@ const C={cream:hex('#FBF5EC'),olive:hex('#5B3F92'),moss:hex('#A98FDD'),deep:hex(
 
 /* application: answers become one WhatsApp message */
 $('as').addEventListener('click',e=>{const f=$('af');if(!f.reportValidity()){e.preventDefault();return}const v=k=>f.elements[k].value.trim();
-$('as').href='https://wa.me/972524424449?text='+encodeURIComponent(['היי עדי, זו המועמדות שלי ל-SHE²','שם: '+v('n'),'העסק: '+v('b'),v('u')&&'קישור: '+v('u'),'AI: '+v('l'),'מה הייצוג שלי יעשה: '+v('w'),$('cp').getAttribute('aria-pressed')==='true'&&'קוד קופון: 2027newme'].filter(Boolean).join('\n'))});
+$('as').href='https://wa.me/972524424449?text='+encodeURIComponent(['היי עדי, זו המועמדות שלי ל-SHE²','שם: '+v('n'),'העסק: '+v('b'),v('u')&&'קישור: '+v('u'),'AI: '+v('l'),'מה הייצוג שלי יעשה: '+v('w')].filter(Boolean).join('\n'))});
 $('af').addEventListener('submit',e=>{e.preventDefault();$('as').click()});
-
-/* coupon */
-$('cp').addEventListener('click',()=>{const on=$('cp').getAttribute('aria-pressed')!=='true',a=on?5500:4950,b=on?4950:5500,t0=performance.now();$('cp').setAttribute('aria-pressed',on);$('cpt').textContent=on?'הופעל':'לחצי להפעלה';
-$('was').innerHTML=on?'במקום <s>5,500 ש"ח</s>, חסכת 550&nbsp;ש"ח, לפני&nbsp;מע"מ':'היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span>';
-const go=n=>{const k=calm.matches?1:clamp((n-t0)/700);$('num').textContent=Math.round(a+(b-a)*k*(2-k)).toLocaleString('en-US');if(k<1)requestAnimationFrame(go)};go(t0)});
 
 /* bootcamp: two days on a dot clock. [day, minutes, word, line, bg, fg, lit, outputs done] */
 const K=[[0,599,'24 שעות.','בואי ל־24 שעות במעבדה שלנו\nלבעלות\u00a0עסקים.','olive','cream','gold',0,'רגע לפני'],
