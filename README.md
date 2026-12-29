@@ -1,3 +1,3 @@
-# I AM²
+# SHE²
 
 24-Hour Avatar Bootcamp
