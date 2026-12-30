@@ -147,15 +147,17 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #end .r{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;margin-top:26px;font-size:20px}#end footer{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:space-between;margin-top:56px;font-size:16px}
 </style>
 <style>
-.ph{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;min-height:100svh;margin:0;overflow:hidden}
-.ph img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.ph .im{position:relative;order:2;min-height:640px}
-.ph figcaption{display:flex;flex-direction:column;justify-content:center;gap:20px;padding:60px max(20px,5vw)}
-.ph h2{font-size:clamp(42px,5.4vw,88px)}.ph p{font-size:clamp(20px,1.7vw,25px);max-width:480px}
-@media(max-width:760px){.ph{display:block;min-height:0;height:100vh;height:100svh}.ph .im{position:absolute;inset:0;min-height:0}.ph .im::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(36,21,63,.88) 72%)}.ph figcaption{position:absolute;inset:auto 0 0;padding:0 22px 34px;gap:10px;color:#FBF5EC}.ph h2{font-size:11vw}.ph p{font-size:18px}}
+#duo{position:relative;height:230vh;background:var(--deep);color:var(--cream)}
+.ph{position:sticky;top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:100vh;height:100svh;overflow:hidden}
+.ph .im{position:relative;order:2}.ph img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.ph .tx{display:grid;align-items:center;padding:60px max(20px,5vw)}.ph .tx>div{grid-area:1/1}
+.ph h2{font-size:clamp(42px,5.4vw,88px)}.ph p{font-size:clamp(20px,1.7vw,25px);max-width:480px;margin-top:20px}
+.ph .b h2{font-size:clamp(34px,4.6vw,76px)}.ph .b{opacity:0;transition:opacity .7s ease}.ph .tx .a{transition:opacity .35s ease .35s}.ph .tx .b{transition:opacity .35s ease}
+#duo.on .b{opacity:1}#duo.on .tx .a{opacity:0;transition-delay:0s}#duo.on .tx .b{transition-delay:.35s}
+@media(max-width:760px){.ph{display:block}.ph .im{position:absolute;inset:0}.ph .im::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(36,21,63,.88) 72%)}.ph .tx{position:absolute;inset:auto 0 0;align-items:end;padding:0 22px 34px;color:#FBF5EC}.ph h2{font-size:11vw}.ph .b h2{font-size:10vw}.ph p{font-size:18px;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.ph .a,.ph .b,#duo.on .a,#duo.on .b{transition:none!important}}
 </style>
-<figure class="ph" style="background:var(--olive);color:var(--cream)"><div class="im"><img src="img/table.jpg" alt="נשים צוחקות סביב שולחן ארוך בחצר וילה, ואחת מהן מגישה קערת ירקות צלויים" loading="lazy" style="object-position:50% 40%"></div><figcaption><h2>שולחן אחד.<br>המון&nbsp;חיבורים.</h2></figcaption></figure>
-
-<figure class="ph" style="background:var(--deep);color:var(--cream)"><div class="im"><img src="img/together.jpg" alt="מיכל אנסקי ועדי קריאף יושבות גב אל גב ליד הבריכה בשעת שקיעה" loading="lazy" style="object-position:50% 38%"></div><figcaption><h2>מי איתך&nbsp;במעבדה?</h2><p>מיכל אנסקי ועדי קריאף, איתך לאורך כל&nbsp;הדרך.</p></figcaption></figure>
+<section id="duo"><div class="ph"><div class="im"><img class="a" src="img/table.jpg" alt="נשים צוחקות סביב שולחן ארוך בחצר וילה, ואחת מהן מגישה קערת ירקות צלויים" style="object-position:50% 40%"><img class="b" src="img/together.jpg" alt="מיכל אנסקי ועדי קריאף יושבות גב אל גב ליד הבריכה בשעת שקיעה" style="object-position:50% 38%"></div><div class="tx"><div class="a"><h2>שולחן אחד.<br>המון&nbsp;חיבורים.</h2></div><div class="b"><h2>מי&nbsp;איתך&nbsp;במעבדה?</h2><p>מיכל אנסקי ועדי קריאף, איתך לאורך כל&nbsp;הדרך.</p></div></div></div></section>
 <section id="host"><div class="w"><article><img src="img/michal.jpg" alt="מיכל אנסקי בחצר הווילה, בשמלה ירוקה" loading="lazy"><div><h2 class="big">מיכל אנסקי</h2><div><p class="ld">יש לה כישרון נדיר: לקחת רעיון, ולהפוך אותו למקום שכולן רוצות להיות&nbsp;בו.</p>
 <p>היא הקימה עם שותפים את שוק האיכרים בנמל תל אביב, והביאה את החקלאים ישר אל לב&nbsp;העיר.<br>הייתה שופטת במאסטר שף, כתבה על אוכל, ועלתה לבמה מול אלפי&nbsp;נשים.</p>
 <p>היום היא ממייסדות קהילת נשות <span style="white-space:nowrap">ה-AI</span> של ישראל, עם יותר מאלף נשים שלומדות לעבוד&nbsp;אחרת.<br>והיא חיה את זה בעצמה: מרים, עוזרת <span style="white-space:nowrap">ה-AI</span> שלה, מנסחת מיילים בלילה, ומיכל מאשרת אותם&nbsp;בבוקר.</p></div></div></article><article><img src="img/adi.jpg" alt="עדי קריאף בחצר הווילה, בחליפה בצבע לילך" loading="lazy"><div><h2 class="big">עדי קריאף</h2><div><p>מייסדת AI Flow, מרצה ומנחת סדנאות בינה מלאכותית לרשויות, למוסדות חינוך ולארגונים&nbsp;מקצועיים.<br>הופכת כלים מורכבים לפשוטים, גם למי שבאה בלי רקע&nbsp;טכני.</p></div></div></article></div></section>
@@ -206,6 +208,9 @@ const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:r
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{v=clamp((v-a)/(b-a));return v*v*(3-2*v)};
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 const C={cream:hex('#FBF5EC'),olive:hex('#5B3F92'),moss:hex('#A98FDD'),deep:hex('#2E1D52'),lilac:hex('#CDB8F3'),plum:hex('#7A5BE0'),gold:hex('#F3CB55'),ink:hex('#24153F')};
+
+/* one photo frame, picture and words change together */
+{const d=$('duo'),f=()=>{const r=d.getBoundingClientRect();d.classList.toggle('on',-r.top>(r.height-innerHeight)*.5)};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()}
 
 /* application: answers become one WhatsApp message */
 $('as').addEventListener('click',e=>{const f=$('af');if(!f.reportValidity()){e.preventDefault();return}const v=k=>f.elements[k].value.trim();
