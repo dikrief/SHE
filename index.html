@@ -157,22 +157,23 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #was{font-size:clamp(22px,2.4vw,32px);min-height:1.6em}
 #price .r{display:flex;flex-direction:column;align-items:flex-start;gap:20px;font-size:21px}#price .big{margin-bottom:.25em}#price h3{font-size:clamp(30px,3.2vw,46px)}
 .inc{margin-top:clamp(60px,7vw,110px)}.inc .wy{font-size:clamp(20px,1.7vw,25px);line-height:1.65;font-weight:400;max-width:33em;margin-top:.5em}#price .inc>h3{font-size:clamp(42px,5vw,72px)}
-.inc dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.4vw;margin:clamp(34px,4vw,60px) 0}.inc dl div{display:flex;flex-direction:column}.inc dt{font:900 clamp(74px,10vw,150px)/.9 var(--serif);color:var(--olive)}.inc dd{margin:8px 0 0;font-size:clamp(20px,1.9vw,28px);font-weight:700}
-.inc ol,.inc ul{list-style:none;padding:0;margin:0;display:grid;gap:0 2.4vw}.inc ol{grid-template-columns:repeat(4,minmax(0,1fr))}.inc ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
-.inc li{border-top:2px solid var(--ink);padding:16px 0 30px;font-size:clamp(19px,1.4vw,21px);line-height:1.6;font-weight:400}.inc li p+p{margin-top:12px}.inc small{font-size:17px;line-height:1.35;display:block}.inc h4{font:900 clamp(28px,2.7vw,42px)/1.1 var(--serif);margin:14px 0 10px}.inc ul b{display:block;font:900 clamp(24px,2.1vw,32px)/1.2 var(--serif)}
+.inc .sm{font-weight:800;font-size:clamp(23px,2.3vw,34px);line-height:1.35;margin-top:1em}
+.inc h4{font:900 clamp(26px,2.4vw,36px)/1.15 var(--serif);color:var(--olive);margin:clamp(44px,4.6vw,70px) 0 16px}
+.inc .pl{list-style:none;margin:0;padding:0;border-bottom:2px solid var(--ink)}
+.inc li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.1fr);gap:8px 4vw;border-top:2px solid var(--ink);padding:24px 0}
+.inc h5{margin:0;font:900 clamp(24px,2vw,30px)/1.2 var(--serif)}.inc small{display:block;font-size:19px;line-height:1.5;font-weight:400;margin-top:4px}
+.inc li p{font-size:clamp(19px,1.45vw,21px);line-height:1.6;font-weight:400}.inc .o b{display:block;font-weight:800}
 #price .btn{background:var(--ink);color:var(--cream)}
-@media(max-width:760px){#price .g,.inc ol,.inc ul{grid-template-columns:minmax(0,1fr)}.inc dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
+@media(max-width:760px){#price .g,.inc li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="price"><div class="w g"><div><h2 class="big">העלות</h2><div id="sum"><span id="num" dir="ltr">5,500</span><small>ש"ח</small></div><p style="font-size:clamp(24px,2.4vw,34px);font-weight:800;margin-bottom:10px">+&nbsp;מע"מ</p><p id="was">היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span></p></div>
 <div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div>
 <div class="w inc"><h3>מה המחיר&nbsp;כולל?</h3><p class="wy">יומיים מלאים של עבודה מעשית על העסק שלך, בקבוצה קטנה ועם שתי מנחות. ארבע הסדנאות בנויות זו על זו: קודם מלמדות את הבינה המלאכותית מי את, אחר כך נותנות לה פנים וקול, מוציאות אותה לעולם, ובסוף מכניסות אותה לעבודה. מכל סדנה את יוצאת עם משהו&nbsp;שעובד.</p>
-<dl class="nm"><div><dt>4</dt><dd>סדנאות</dd></div><div><dt>13</dt><dd>שעות&nbsp;עבודה</dd></div><div><dt>4</dt><dd>ארוחות</dd></div><div><dt>1</dt><dd>לילה&nbsp;במקום</dd></div></dl>
-<ol class="ws">
-<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">10:00-13:30</span></small><h4>סדנת&nbsp;קלוד</h4><p>קלוד (Claude) הוא כלי בינה מלאכותית שמדברים איתו בשפה רגילה. נלמד אותו להכיר אותך: את הקול, את הידע ואת הלקוחות שלך. זה הבסיס לכל מה שיבוא&nbsp;אחר&nbsp;כך.</p><p><b>יוצאת עם:</b> עוזרת AI שמכירה את&nbsp;העסק.</p></li>
-<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">14:30-18:00</span></small><h4>סדנת&nbsp;אווטאר</h4><p>מקליטות, מצלמות ונותנות לאווטאר שלך פנים וקול. ואז מקשיבות, מתקנות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p><b>יוצאת עם:</b> אווטאר שמדבר בקול&nbsp;שלך.</p></li>
-<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">8:00-11:00</span></small><h4>הבמה&nbsp;שלך</h4><p>סרטון שאף אחד לא רואה לא עוזר לעסק. נלמד איך פותחים סרטון כך שירצו להמשיך לצפות, מה כותבים לידו, ואיך מעלים אותו לרשתות שבהן הלקוחות&nbsp;שלך.</p><p><b>יוצאת עם:</b> סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li>
-<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">11:15-14:15</span></small><h4>שליטה&nbsp;בעסק</h4><p>לקוחות, משימות, מיילים ומספרים: כל מה שמנהל אותך היום. נסדר אותו יחד בעזרת העוזרת החדשה שלך, כדי שאת תחזרי לנהל&nbsp;אותו.</p><p><b>יוצאת עם:</b> משימה קבועה אחת שכבר לא עלייך, ותמונה ברורה של&nbsp;העסק.</p></li></ol>
-<ul class="ho"><li><b>לינה</b>לילה אחד&nbsp;במקום.</li><li><b>ארוחות</b>צהריים, ערב, בוקר&nbsp;וצהריים.</li><li><b>בין לבין</b>נשנושים, שתייה&nbsp;ואלכוהול.</li></ul></div></section>
+<p class="sm">4&nbsp;סדנאות, 13&nbsp;שעות&nbsp;עבודה, 4&nbsp;ארוחות ולילה&nbsp;אחד.</p>
+<h4>היום&nbsp;הראשון</h4><ul class="pl"><li><div><h5>סדנת&nbsp;קלוד</h5><small><span dir="ltr">10:00-13:30</span></small></div><p>מלמדות את קלוד (Claude), כלי בינה מלאכותית שמדברים איתו בשפה רגילה, להכיר את הקול, הידע והלקוחות&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>עוזרת AI שמכירה את&nbsp;העסק.</p></li><li><div><h5>סדנת&nbsp;אווטאר</h5><small><span dir="ltr">14:30-18:00</span></small></div><p>מקליטות, מצלמות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p class="o"><b>יוצאת עם</b>אווטאר שמדבר בקול&nbsp;שלך.</p></li></ul>
+<h4>היום&nbsp;השני</h4><ul class="pl"><li><div><h5>הבמה&nbsp;שלך</h5><small><span dir="ltr">8:00-11:00</span></small></div><p>לומדות איך פותחים סרטון, מה כותבים לידו ואיך מעלים אותו לרשתות שבהן הלקוחות&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li><li><div><h5>שליטה&nbsp;בעסק</h5><small><span dir="ltr">11:15-14:15</span></small></div><p>מסדרות לקוחות, משימות, מיילים ומספרים בעזרת העוזרת החדשה&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>משימה קבועה אחת שכבר לא&nbsp;עלייך.</p></li></ul>
+<h4>כל&nbsp;השאר&nbsp;עלינו</h4><ul class="pl"><li><div><h5>לינה</h5></div><p>לילה אחד&nbsp;במקום.</p></li><li><div><h5>ארוחות</h5></div><p>צהריים וערב ביום הראשון, בוקר וצהריים ביום&nbsp;השני.</p></li><li><div><h5>בין&nbsp;לבין</h5></div><p>נשנושים, שתייה&nbsp;ואלכוהול.</p></li></ul>
+</div></section>
 <section id="faq" class="w"><h2 class="big">לפני&nbsp;שאת&nbsp;אורזת</h2><div>
 <details open><summary>מה זה בעצם&nbsp;אווטאר?</summary><p>דמות דיגיטלית שנראית ונשמעת כמוך. מצלמים ומקליטים אותך פעם אחת, ואחר כך את כותבת מה להגיד, והיא אומרת את זה בסרטון. שום דבר לא יוצא בשמך בלי שאישרת&nbsp;אותו.</p></details>
 <details><summary>צריך להבין במחשבים?</summary><p>לא. אם את יודעת לשלוח מייל והודעת וואטסאפ, יש לך מספיק כדי להתחיל. אנחנו שואלות על הרמה שלך רק כדי להרכיב קבוצה שיכולה להתקדם&nbsp;יחד.</p></details>
