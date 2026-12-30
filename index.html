@@ -161,6 +161,15 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 .inc h4{font:900 clamp(26px,2.4vw,36px)/1.15 var(--serif);color:var(--olive);margin:clamp(44px,4.6vw,70px) 0 16px}
 .inc .pl{list-style:none;margin:0;padding:0;border-bottom:2px solid var(--ink)}
 .inc li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.1fr);gap:8px 4vw;border-top:2px solid var(--ink);padding:24px 0}
+#tl{--x:12px;position:relative;margin-top:clamp(40px,4.4vw,66px);padding-inline-start:clamp(44px,5vw,76px)}
+#tl::before,#tlf{content:"";position:absolute;inset-inline-start:calc(var(--x) - 1.5px);top:var(--t,20px);height:var(--h,calc(100% - 60px));width:3px;background:rgba(36,21,63,.2)}#tlf{background:var(--olive);transform-origin:top;transform:scaleY(0);will-change:transform}
+#tl h4,#tl li{position:relative}#tl h4{margin:clamp(40px,4.2vw,64px) 0 6px}#tl h4:first-of-type{margin-top:0}
+#tl .pl{border:0}#tl li{border:0;padding:20px 0}
+#tl h4::before,#tl li::before{content:"";position:absolute;inset-inline-start:calc(var(--x) - clamp(44px,5vw,76px));top:.58em;width:16px;height:16px;border-radius:50%;background:var(--lilac);border:3px solid var(--olive);box-sizing:border-box;transform:translate(50%,-50%) scale(1);transition:background .35s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+#tl h4::before{width:26px;height:26px}#tl li::before{top:38px}
+#tl .on::before{background:var(--gold);transform:translate(50%,-50%) scale(1.25)}
+#tl li>*{opacity:.42;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease}#tl li>:nth-child(2){transition-delay:.08s}#tl li>:nth-child(3){transition-delay:.16s}#tl li.on>*{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){#tl li>*{opacity:1;transform:none}}
 .inc h5{margin:0;font:900 clamp(24px,2vw,30px)/1.2 var(--serif)}.inc small{display:block;font-size:19px;line-height:1.5;font-weight:400;margin-top:4px}
 .inc li p{font-size:clamp(19px,1.45vw,21px);line-height:1.6;font-weight:400}.inc .o b{display:block;font-weight:800}
 #price .btn{background:var(--ink);color:var(--cream)}
@@ -170,9 +179,9 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 <div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div>
 <div class="w inc"><h3>מה המחיר&nbsp;כולל?</h3><p class="wy">יומיים מלאים של עבודה מעשית על העסק שלך, בקבוצה קטנה ועם שתי מנחות. ארבע הסדנאות בנויות זו על זו: קודם מלמדות את הבינה המלאכותית מי את, אחר כך נותנות לה פנים וקול, מוציאות אותה לעולם, ובסוף מכניסות אותה לעבודה. מכל סדנה את יוצאת עם משהו&nbsp;שעובד.</p>
 <p class="sm">4&nbsp;סדנאות, 13&nbsp;שעות&nbsp;עבודה, 4&nbsp;ארוחות ולילה&nbsp;אחד.</p>
-<h4>היום&nbsp;הראשון</h4><ul class="pl"><li><div><h5>סדנת&nbsp;קלוד</h5><small><span dir="ltr">10:00-13:30</span></small></div><p>מלמדות את קלוד (Claude), כלי בינה מלאכותית שמדברים איתו בשפה רגילה, להכיר את הקול, הידע והלקוחות&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>עוזרת AI שמכירה את&nbsp;העסק.</p></li><li><div><h5>סדנת&nbsp;אווטאר</h5><small><span dir="ltr">14:30-18:00</span></small></div><p>מקליטות, מצלמות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p class="o"><b>יוצאת עם</b>אווטאר שמדבר בקול&nbsp;שלך.</p></li></ul>
+<div id="tl"><i id="tlf" aria-hidden="true"></i><h4>היום&nbsp;הראשון</h4><ul class="pl"><li><div><h5>סדנת&nbsp;קלוד</h5><small><span dir="ltr">10:00-13:30</span></small></div><p>מלמדות את קלוד (Claude), כלי בינה מלאכותית שמדברים איתו בשפה רגילה, להכיר את הקול, הידע והלקוחות&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>עוזרת AI שמכירה את&nbsp;העסק.</p></li><li><div><h5>סדנת&nbsp;אווטאר</h5><small><span dir="ltr">14:30-18:00</span></small></div><p>מקליטות, מצלמות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p class="o"><b>יוצאת עם</b>אווטאר שמדבר בקול&nbsp;שלך.</p></li></ul>
 <h4>היום&nbsp;השני</h4><ul class="pl"><li><div><h5>הבמה&nbsp;שלך</h5><small><span dir="ltr">8:00-11:00</span></small></div><p>לומדות איך פותחים סרטון, מה כותבים לידו ואיך מעלים אותו לרשתות שבהן הלקוחות&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li><li><div><h5>שליטה&nbsp;בעסק</h5><small><span dir="ltr">11:15-14:15</span></small></div><p>מסדרות לקוחות, משימות, מיילים ומספרים בעזרת העוזרת החדשה&nbsp;שלך.</p><p class="o"><b>יוצאת עם</b>משימה קבועה אחת שכבר לא&nbsp;עלייך.</p></li></ul>
-<h4>כל&nbsp;השאר&nbsp;עלינו</h4><ul class="pl"><li><div><h5>לינה</h5></div><p>לילה אחד&nbsp;במקום.</p></li><li><div><h5>ארוחות</h5></div><p>צהריים וערב ביום הראשון, בוקר וצהריים ביום&nbsp;השני.</p></li><li><div><h5>בין&nbsp;לבין</h5></div><p>נשנושים, שתייה&nbsp;ואלכוהול.</p></li></ul>
+<h4>כל&nbsp;השאר&nbsp;עלינו</h4><ul class="pl"><li><div><h5>לינה</h5></div><p>לילה אחד&nbsp;במקום.</p></li><li><div><h5>ארוחות</h5></div><p>צהריים וערב ביום הראשון, בוקר וצהריים ביום&nbsp;השני.</p></li><li><div><h5>בין&nbsp;לבין</h5></div><p>נשנושים, שתייה&nbsp;ואלכוהול.</p></li></ul></div>
 </div></section>
 <section id="faq" class="w"><h2 class="big">לפני&nbsp;שאת&nbsp;אורזת</h2><div>
 <details open><summary>מה זה בעצם&nbsp;אווטאר?</summary><p>דמות דיגיטלית שנראית ונשמעת כמוך. מצלמים ומקליטים אותך פעם אחת, ואחר כך את כותבת מה להגיד, והיא אומרת את זה בסרטון. שום דבר לא יוצא בשמך בלי שאישרת&nbsp;אותו.</p></details>
@@ -195,6 +204,14 @@ const C={cream:hex('#FBF5EC'),olive:hex('#5B3F92'),moss:hex('#A98FDD'),deep:hex(
 
 /* one photo frame, picture and words change together */
 {const d=$('duo'),f=()=>{const r=d.getBoundingClientRect();d.classList.toggle('on',-r.top>(r.height-innerHeight)*.5)};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()}
+
+/* schedule: a line travels from point to point with the scroll */
+{const d=$('tl'),f=$('tlf'),P=[...d.querySelectorAll('h4,li')];let y=0,run=0,Y=[],h=1;
+const at=e=>e.tagName==='LI'?38:parseFloat(getComputedStyle(e).fontSize)*.58;
+const lay=()=>{const t=d.getBoundingClientRect().top;Y=P.map(e=>e.getBoundingClientRect().top-t+at(e));h=Y[Y.length-1]-Y[0];d.style.setProperty('--t',Y[0]+'px');d.style.setProperty('--h',h+'px');go()};
+const step=()=>{const g=clamp(innerHeight*.62-d.getBoundingClientRect().top-Y[0],0,h);y=calm.matches?g:y+(g-y)*.12;if(Math.abs(g-y)<.5)y=g;f.style.transform=`scaleY(${y/h})`;const live=d.getBoundingClientRect().top<innerHeight*.62-Y[0];P.forEach((e,i)=>e.classList.toggle('on',live&&y>=Y[i]-Y[0]-2));if(y!==g)requestAnimationFrame(step);else run=0};
+const go=()=>{if(!run){run=1;requestAnimationFrame(step)}};
+addEventListener('scroll',go,{passive:true});new ResizeObserver(lay).observe(d);document.fonts?.ready.then(lay);lay()}
 
 /* application: answers become one WhatsApp message */
 $('as').addEventListener('click',e=>{const f=$('af');if(!f.reportValidity()){e.preventDefault();return}const v=k=>f.elements[k].value.trim();
