@@ -186,16 +186,28 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #sum{font:900 clamp(84px,12.2vw,185px)/.95 var(--serif);letter-spacing:.01em;display:flex;align-items:baseline;gap:.12em}#sum small{font-size:.38em}
 #was{font-size:clamp(22px,2.4vw,32px);min-height:1.6em}
 #price .r{display:flex;flex-direction:column;align-items:flex-start;gap:20px;font-size:21px}#price .big{margin-bottom:.25em}#price h3{font-size:clamp(30px,3.2vw,46px)}
+.inc{margin-top:clamp(60px,7vw,110px)}.inc .wy{font-size:clamp(21px,2.1vw,31px);line-height:1.4;max-width:27em;margin-top:.5em}#price .inc>h3{font-size:clamp(42px,5vw,72px)}
+.inc dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.4vw;margin:clamp(34px,4vw,60px) 0}.inc dl div{display:flex;flex-direction:column}.inc dt{font:900 clamp(74px,10vw,150px)/.9 var(--serif);color:var(--olive)}.inc dd{margin:8px 0 0;font-size:clamp(20px,1.9vw,28px);font-weight:700}
+.inc ol,.inc ul{list-style:none;padding:0;margin:0;display:grid;gap:0 2.4vw}.inc ol{grid-template-columns:repeat(4,minmax(0,1fr))}.inc ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
+.inc li{border-top:2px solid var(--ink);padding:16px 0 30px;font-size:clamp(18px,1.4vw,21px);line-height:1.45}.inc li p+p{margin-top:12px}.inc small{font-size:17px;line-height:1.35;display:block}.inc h4{font:900 clamp(28px,2.7vw,42px)/1.1 var(--serif);margin:14px 0 10px}.inc ul b{display:block;font:900 clamp(24px,2.1vw,32px)/1.2 var(--serif)}
 #price .btn{background:var(--ink);color:var(--cream)}
-@media(max-width:760px){#price .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#price .g,.inc ol,.inc ul{grid-template-columns:minmax(0,1fr)}.inc dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
 </style>
 <section id="price"><div class="w g"><div><h2 class="big">העלות</h2><div id="sum"><span id="num" dir="ltr">5,500</span><small>ש"ח</small></div><p style="font-size:clamp(24px,2.4vw,34px);font-weight:800;margin-bottom:10px">+&nbsp;מע"מ</p><p id="was">היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span></p></div>
-<div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div></section>
+<div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div>
+<div class="w inc"><h3>מה המחיר&nbsp;כולל?</h3><p class="wy">ארבע סדנאות מלאות, ולילה אחד ביחד.<br>את לא לומדת על AI. את בונה איתו את העסק שלך, ויוצאת מכל סדנה עם משהו&nbsp;שעובד.</p>
+<dl class="nm"><div><dt>4</dt><dd>סדנאות</dd></div><div><dt>14</dt><dd>שעות&nbsp;עבודה</dd></div><div><dt>4</dt><dd>ארוחות</dd></div><div><dt>1</dt><dd>לילה&nbsp;במקום</dd></div></dl>
+<ol class="ws">
+<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">10:00-13:30</span></small><h4>סדנת&nbsp;קלוד</h4><p>מלמדות את Claude להכיר אותך: הקול, הידע והלקוחות&nbsp;שלך.</p><p><b>יוצאת עם:</b> עוזרת AI שמכירה את&nbsp;העסק.</p></li>
+<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">14:30-18:00</span></small><h4>סדנת&nbsp;אווטאר</h4><p>מקליטות, מצלמות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p><b>יוצאת עם:</b> אווטאר שמדבר בקול&nbsp;שלך.</p></li>
+<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">8:00-11:30</span></small><h4>הבמה&nbsp;שלך</h4><p>מהסרטון הראשון ועד לרשתות: פתיח שעוצר, כיתוב, התאמה לכל רשת&nbsp;והעלאה.</p><p><b>יוצאת עם:</b> סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li>
+<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">11:30-15:00</span></small><h4>שליטה&nbsp;בעסק</h4><p>מסדרות בעזרת AI את מה שמנהל אותך היום: לקוחות, משימות&nbsp;ומספרים.</p><p><b>יוצאת עם:</b> משימה קבועה אחת שכבר לא עלייך, ותמונה ברורה של&nbsp;העסק.</p></li></ol>
+<ul class="ho"><li><b>לינה</b>לילה אחד&nbsp;במקום.</li><li><b>ארוחות</b>צהריים, ערב, בוקר&nbsp;וצהריים.</li><li><b>בין לבין</b>נשנושים, שתייה&nbsp;ואלכוהול.</li></ul></div></section>
 <section id="faq" class="w"><h2 class="big">לפני&nbsp;שאת&nbsp;אורזת</h2><div>
 <details open><summary>צריך לדעת AI?</summary><p>לא.<br>אנחנו שואלות על הרמה שלך כדי להרכיב קבוצה שמתקדמת&nbsp;יחד.</p></details>
 <details><summary>בוטקאמפ? זה קשוח?</summary><p>רק בקצב.<br>עובדות מרוכז, עוצרות לנשום ולאכול טוב, ואף אחת לא נשארת&nbsp;מאחור.</p></details>
 <details><summary>מה להביא?</summary><p>מחשב נייד, בגדים נוחים, הודעה קולית, משהו שכתבת ושאלה שלקוחות תמיד שואלות&nbsp;אותך.</p></details>
-<details><summary>ישנות שם?</summary><p>פרטים על לינה יפורסמו יחד עם המקום&nbsp;והתאריך.</p></details>
+<details><summary>ישנות שם?</summary><p>כן.<br>הלינה כלולה במחיר. פרטי המקום יפורסמו יחד עם&nbsp;התאריך.</p></details>
 <details><summary>איפה הווילה?</summary><p>כתבי לי בוואטסאפ ואשלח לך את&nbsp;הפרטים.</p></details></div></section>
 <section id="end"><canvas id="gl2" aria-hidden="true"></canvas><div class="w"><h2 class="big" dir="ltr" style="text-align:right">Meet your<br>digital&nbsp;self.</h2>
 <div class="r"><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a><span>מספר המקומות מוגבל, באישור אישי&nbsp;בלבד</span></div>
@@ -220,9 +232,9 @@ $('af').addEventListener('submit',e=>{e.preventDefault();$('as').click()});
 /* bootcamp: two days on a dot clock. [day, minutes, word, line, bg, fg, lit, outputs done] */
 const K=[[0,599,'24 שעות.','בואי ל־24 שעות במעבדה שלנו\nלבעלות\u00a0עסקים.','olive','cream','gold',0,'רגע לפני'],
 [1,600,'להקשיב.','פותחות בשאלה: איך מלמדים אווטאר לדבר בקול\u00a0שלך?\nסביב שולחן אחד, כל אחת משמיעה הודעה קולית שהביאה מהבית.\nלפעמים דווקא מי שפוגשת אותך בפעם הראשונה שומעת מיד מה כל כך מיוחד בדרך שבה את מספרת\u00a0סיפור.','deep','cream','gold',0,'בבוקר הראשון'],
-[1,780,'לזקק.','מה את יודעת היום שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין?\nמתוך מה שכתבת, אמרת ויצרת נבחר את המילים והרעיונות שתרצי לתת לאווטאר\u00a0שלך.','olive','cream','gold',0,'אחר הצהריים'],
-[1,1020,'ליצור.','מקליטות, מצלמות, כותבות. ואז, בפעם הראשונה, את פוגשת את האווטאר שלך על\u00a0המסך.\nיש משפט שבחיים לא היית אומרת ככה? עוצרות\u00a0ומדייקות.','deep','cream','gold',1,'בערב'],
-[1,1095,'לנשום.','מכינות יחד ארוחת ערב ממה שהגיע הבוקר\u00a0מהשוק.\nאחר כך מדורה, שיחות וזמן\u00a0לעצמך.','olive','cream','gold',1,'סביב השולחן'],
+[1,720,'לזקק.','מה את יודעת היום שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין?\nמתוך מה שכתבת, אמרת ויצרת נבחר את המילים והרעיונות שתרצי לתת לאווטאר\u00a0שלך.','olive','cream','gold',0,'לקראת הצהריים'],
+[1,870,'ליצור.','מקליטות, מצלמות, כותבות. ואז, בפעם הראשונה, את פוגשת את האווטאר שלך על\u00a0המסך.\nיש משפט שבחיים לא היית אומרת ככה? עוצרות\u00a0ומדייקות.','deep','cream','gold',1,'אחר הצהריים'],
+[1,1170,'לנשום.','מכינות יחד ארוחת ערב ממה שהגיע הבוקר\u00a0מהשוק.\nאחר כך מדורה, שיחות ולילה של\u00a0מנוחה.','olive','cream','gold',1,'בערב'],
 [2,480,'לנסות.','חוזרות לשאלה של הלקוחה. עכשיו האווטאר שלך עונה לה\u00a0בסרטון.\nהאם את מזהה את עצמך בתשובה, ומוכנה לעמוד\u00a0מאחוריה?','lilac','ink','ink',2,'למחרת בבוקר'],
 [2,900,'I\u00a0AM²','נכנסת אחת. יצאת\u00a0בריבוע.\nושבוע אחרי, תשאלו זו את זו: נו, מה הריבוע שלך כבר יודע\u00a0לעשות?','deep','cream','gold',3,'']];
 $('csr').innerHTML=K.map(k=>`<li>${k[0]?`יום ${k[0]}, ${(k[1]/60|0)}:${String(k[1]%60).padStart(2,'0')}. `:''}${k[2]} ${k[3]}</li>`).join('');
@@ -239,7 +251,7 @@ $('cw').replaceChildren(...k[2].split(' ').flatMap((w,j)=>[...(j?[document.creat
 if(!calm.matches){$('cw').querySelectorAll('i').forEach((b,j)=>b.animate([{transform:`translateY(${up*105}%)`},{transform:'none'}],{duration:420,delay:j*28,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}));$('cl').animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:380,delay:140,easing:'ease-out',fill:'backwards'})}
 $('crail').querySelectorAll('span').forEach((e,j)=>e.classList.toggle('on',j<k[7]))};
 const camp=r=>{const n=K.length,q=clamp(-r.top/(r.height-innerHeight))*(n-.001),i=q|0,f=ss(.45,1,q-i),k=K[i],e=K[i+1];setK(i);
-let m=k[1];if(e){const same=e[0]===k[0]||!k[0],to=same?e[1]:1140;m=k[1]+(to-k[1])*f}m=Math.floor(m+.001)%1440;
+let m=k[1];if(e){const same=e[0]===k[0]||!k[0],to=same?e[1]:1380;m=k[1]+(to-k[1])*f}m=Math.floor(m+.001)%1440;
 clock(String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),k);$('crail').style.setProperty('--g',i?clamp((q-1)/(n-2)):0)};
 setK(0);
 
