@@ -1,3 +1,3 @@
 # SHE²
 
-24-Hour Avatar Bootcamp
+Avatar Bootcamp. Michal Ansky & Adi Krief

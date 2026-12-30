@@ -2,16 +2,16 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>SHE² | 24-Hour Avatar Bootcamp</title>
-<meta name="claude:search" content="דף נחיתה בעברית ל-SHE², בוטקאמפ אווטאר של 24 שעות לבעלות עסקים, עם מיכל אנסקי ועדי קריאף. Landing page for a 24-hour avatar bootcamp.">
+<title>SHE² | Avatar Bootcamp</title>
+<meta name="claude:search" content="דף נחיתה בעברית ל-SHE², בוטקאמפ אווטאר של יומיים ולילה לבעלות עסקים, עם מיכל אנסקי ועדי קריאף. Landing page for an avatar bootcamp.">
 <script>/* always open at the top, never where the last visit stopped */
 try{history.scrollRestoration='manual'}catch(e){}
 (()=>{const top=()=>scrollTo({top:0,left:0,behavior:'instant'});let moved=0;['wheel','touchstart','keydown','pointerdown'].forEach(n=>addEventListener(n,()=>{moved=1},{once:true,passive:true}));
 if(location.hash)try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
 top();['DOMContentLoaded','load'].forEach(n=>addEventListener(n,()=>{if(!moved){top();requestAnimationFrame(top)}}));addEventListener('pageshow',e=>{if(e.persisted)top()})})();</script>
-<meta name="description" content="24 שעות ליצירת האווטאר שלך, עם מיכל אנסקי ועדי קריאף. לבעלות עסקים. מספר המקומות מוגבל, באישור אישי בלבד.">
+<meta name="description" content="כמה רחוק היית יכולה להגיע אילו יכולת להיות בשני מקומות בו זמנית? יומיים. לילה אחד. קבוצה אינטימית של נשים. בהנחיית מיכל אנסקי ועדי קריאף.">
 <meta property="og:title" content="SHE² | היא בריבוע">
-<meta property="og:description" content="24 שעות ליצירת האווטאר שלך, עם מיכל אנסקי ועדי קריאף. לבעלות עסקים. מספר המקומות מוגבל, באישור אישי בלבד.">
+<meta property="og:description" content="כמה רחוק היית יכולה להגיע אילו יכולת להיות בשני מקומות בו זמנית? יומיים. לילה אחד. קבוצה אינטימית של נשים. בהנחיית מיכל אנסקי ועדי קריאף.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dikrief.github.io/SHE/">
 <meta property="og:image" content="https://dikrief.github.io/SHE/img/share.jpg">
@@ -31,6 +31,10 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 .w{max-width:1240px;margin:0 auto;padding-inline:max(20px,4vw)}
 .big{font-size:clamp(42px,6.8vw,96px)}
+.rd p,.rd li{font-size:clamp(20px,1.6vw,24px);line-height:1.7;font-weight:400;letter-spacing:.01em}.rd p{max-width:33em}.rd p+p{margin-top:1em}
+.rd .big{font-size:clamp(40px,5.2vw,78px)}.rd .ld{font-size:clamp(25px,2.5vw,37px);line-height:1.4;font-weight:700;max-width:25em}
+.rw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:14px 5vw;border-top:2px solid var(--ink);padding:clamp(34px,4vw,60px) 0}.rw h3{font-size:clamp(38px,4.4vw,68px);color:var(--olive)}.rw small{display:block;font-size:18px;font-weight:700;margin-bottom:8px}
+@media(max-width:760px){.rw{grid-template-columns:minmax(0,1fr)}}
 .btn{display:inline-block;background:var(--lilac);color:var(--ink);font-weight:700;font-size:19px;text-decoration:none;padding:14px 30px;transition:transform .3s,background .3s}
 .btn:hover{transform:scale(1.06);background:var(--cream);color:var(--ink)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -43,141 +47,107 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #bar{transition:transform .35s}#bar.up{transform:translateY(-90px)}#bar:focus-within{transform:none}#bar div{pointer-events:auto;display:flex;align-items:center;gap:20px;background:var(--ink);color:var(--cream);padding:6px 22px 6px 6px;font-size:16px}
 #bar b{font:900 18px var(--serif)}#bar a{text-decoration:none;padding:9px 0}#bar .c{background:var(--lilac);color:var(--ink);font-weight:700;padding:9px 20px}
 @media(max-width:600px){#bar .x,#bar b{display:none}#bar div{padding:0;background:none}#bar .c{box-shadow:0 0 0 5px var(--ink)}}
-#stage{position:relative;height:350vh}
-#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--deep)}
+#stage{position:relative;height:300vh;background:var(--lilac)}
+#pin{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--deep)}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .cap{position:absolute;inset-inline-start:max(20px,6vw);top:52%;transform:translateY(-50%);width:min(42vw,640px);display:flex;flex-direction:column;align-items:flex-start;gap:20px;color:var(--cream);font-size:21px;will-change:opacity}
 .cap h1{font-size:clamp(40px,5.1vw,92px);line-height:1.1;white-space:nowrap}.ok .n{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.cap .n{font:900 clamp(24px,2.3vw,36px)/1 var(--serif);color:var(--lilac)}
 .cap h2{font-size:clamp(40px,5vw,80px)}
-.cap b{font-weight:800}.cap.q h1{text-wrap:balance;font-size:clamp(60px,7.2vw,122px);line-height:.98}@media(max-width:760px){.cap.q h1{font-size:16.5vw}}.cap.q .s b{color:var(--gold)}@media(max-width:760px){.cap .wd{display:none}.cap.k h2{font-size:9.6vw}}.cap .s{font:300 clamp(24px,2.5vw,34px)/1.25 var(--serif)}
+.cap b{font-weight:800}.cap.q h1{font-size:clamp(54px,6vw,100px);line-height:1}.cap.q .s{font-size:clamp(23px,2.1vw,32px);line-height:1.25}.cap.q{gap:16px}.cap .hl{font-weight:700}.cap .btn{margin-top:6px}@media(max-width:760px){.cap.q{gap:9px}.cap.q h1{font-size:13.6vw}.cap.q .s{font-size:21px}.cap.q p{line-height:1.42}.cap .btn{margin-top:4px;padding:11px 26px}}.cap.q .s b{color:var(--gold)}.cap p{font-weight:400}.cap .hl{font-weight:700}@media(max-width:760px){.cap .wd{display:none}.cap.k h2{font-size:9.6vw}}.cap .s{font:300 clamp(24px,2.5vw,34px)/1.25 var(--serif)}
 .cap.k{color:var(--ink)}
 .cap:not(:first-of-type){opacity:0;visibility:hidden}
-@media(max-width:760px){.cap{top:auto;bottom:max(34px,5svh);transform:none;inset-inline:22px;width:auto;gap:13px;font-size:18px}.cap h1{font-size:min(9.9vw,64px)}.cap .n{font-size:22px}.cap h2{font-size:10.8vw}}
+@media(max-width:760px){.cap{top:auto;bottom:calc(100lvh - 100svh + 26px);transform:none;inset-inline:22px;width:auto;gap:13px;font-size:18px}.cap h1{font-size:min(9.9vw,64px)}.cap .n{font-size:22px}.cap h2{font-size:10.8vw}}
 </style>
 <nav id="bar" class="up" aria-label="ניווט"><div><b dir="ltr">SHE²</b><a class="x" href="#out">עם מה יוצאות</a><a class="x" href="#camp">הבוטקאמפ</a><a class="x" href="#host">מי אנחנו</a><a class="x" href="#price">העלות</a><a class="c" href="#apply">להגשת&nbsp;מועמדות</a></div></nav>
 <header id="stage"><div id="pin">
 <canvas id="gl" aria-hidden="true"></canvas>
-<div class="cap q"><p class="n" dir="ltr">SHE²</p><h1>היא<br>בריבוע.</h1><p class="s"><b dir="ltr" style="display:block;text-align:right">24-Hour Avatar&nbsp;Bootcamp</b></p><p class="s">את כבר יודעת מי&nbsp;את.<br>עכשיו בואי לגלות מה הייצוג הדיגיטלי שלך יכול לעשות&nbsp;בעולם.</p><p>24 שעות ליצירת האווטאר&nbsp;שלך.<br>עם מיכל אנסקי ועדי&nbsp;קריאף.<br>תאריך יפורסם&nbsp;בקרוב.<br><b>מספר המקומות מוגבל. באישור אישי&nbsp;בלבד.</b></p></div>
-<div class="cap"><h2>זו את.</h2><p class="s">לקח לך חיים שלמים לפתח את הקול&nbsp;שלך.</p><p class="s"><b>איך מלמדים אווטאר לדבר&nbsp;בו?</b></p></div>
-<div class="cap k"><h2>וזו את,&nbsp;בריבוע.</h2><p class="s"><b>האווטאר מדבר בקול&nbsp;שלך.<br>עוזרת <span style="white-space:nowrap">ה-AI</span> לומדת איך את&nbsp;עובדת.</b></p><p>את בוחרת מה הם יגידו ויעשו, ומה נשאר לשיחה אישית&nbsp;איתך.</p><p><b>הם שם. את&nbsp;כאן.</b></p></div>
+<div class="cap q"><p class="n" dir="ltr">SHE²</p><h1>היא&nbsp;בריבוע.</h1><p class="s"><b>כמה רחוק היית יכולה להגיע אילו יכולת להיות בשני מקומות בו&nbsp;זמנית?</b></p><p class="hl">יומיים. לילה אחד. קבוצה אינטימית של&nbsp;נשים.</p><p>בהנחיית מיכל אנסקי ועדי קריאף, תיצרי את הייצוג הדיגיטלי שלך, תלמדי אותו לדבר בקולך ותבני לעצמך עוזרת אישית מבוססת בינה&nbsp;מלאכותית.</p><p class="hl">הידע שלך. האישיות שלך. האפשרויות שלך&nbsp;בריבוע.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div>
+<div class="cap"><h2>זו את.</h2><p class="s">לקח לך חיים שלמים לפתח את הקול&nbsp;שלך.</p><p>הוא נמצא בסיפורים שאת מספרת, במילים שאת בוחרת ובהומור&nbsp;שלך.</p></div>
+<div class="cap k"><h2>וזו את,&nbsp;בריבוע.</h2><p class="s">דמות דיגיטלית שנראית ונשמעת כמוך, ואומרת רק את מה שאת&nbsp;בחרת.</p><p>היא עונה, מסבירה ומספרת בשמך. ואת פנויה למה שרק את יכולה&nbsp;לעשות.</p></div>
 </div></header>
 
 <style>
-#out{background:var(--deep);color:var(--cream);padding-block:clamp(80px,9vw,140px) 0}
-#out .l{font-size:clamp(22px,2.3vw,34px);line-height:1.35;margin-top:22px;max-width:24em}
-#og{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:5vw;margin-top:clamp(20px,3vw,40px)}
-#ocw{position:sticky;top:0;height:100vh;height:100svh;order:2}#oc{position:absolute;inset:0;width:100%;height:100%}
-#ol{list-style:none;margin:0;padding:0}
-#ol li{min-height:82vh;display:flex;flex-direction:column;justify-content:center;gap:16px;border-top:2px solid rgba(251,245,236,.3);opacity:.38;transition:opacity .35s}#ol li.on{opacity:1}
-#ol h3{font-size:clamp(46px,6vw,92px);line-height:1}#ol .m{min-height:100vh}#ol .m h3{font-size:clamp(64px,7.6vw,118px)}#ol .m .g{font-size:clamp(28px,3.1vw,46px)}#ol p{font-size:clamp(20px,1.8vw,26px);line-height:1.45;max-width:23em}
-#ol .g{font-weight:800;font-size:clamp(23px,2.3vw,33px);line-height:1.25;color:var(--gold)}
-@media(max-width:760px){#og{display:block}#ocw{height:41svh;background:var(--deep);z-index:1;margin-inline:-20px}#ol li{min-height:59svh;gap:12px;justify-content:flex-start;padding-top:28px}#ol h3{font-size:min(12.4vw,58px)}#ol .m{min-height:66svh}#ol .m h3{font-size:min(15.5vw,72px)}#ol .m .g{font-size:27px}}
-</style>
-<section id="out"><div class="w"><h2 class="big">עם מה את&nbsp;יוצאת?</h2><p class="l">עם הייצוג שלך בעולם&nbsp;הדיגיטלי.</p>
-<div id="og"><div id="ocw"><canvas id="oc" aria-hidden="true"></canvas></div><ol id="ol">
-<li class="m"><h3>אווטאר מדבר</h3><p class="g">בפנים ובקול&nbsp;שלך.</p><p>במילים שלך, עם ההומור&nbsp;שלך.</p></li>
-<li><h3>סרטון ראשון לעסק</h3><p>תשובה לשאלה אמיתית של&nbsp;לקוחה.</p><p class="g">ערוכה, ומוכנה&nbsp;לאישורך.</p></li>
-<li><h3>עוזרת AI לעסק&nbsp;שלך</h3><p>נלמד אותה להכיר את הדרך שבה את&nbsp;עובדת.</p><p class="g">ונבחר משימה אחת שתעבור אליה כבר&nbsp;השבוע.</p></li>
-</ol></div></div></section>
-<style>
-#sq{background:var(--lilac);color:var(--ink);padding-block:clamp(70px,8vw,120px)}
-#sq dl{margin:0;border-bottom:2px solid var(--ink)}
-#sq div.x{display:flex;justify-content:space-between;align-items:baseline;gap:6px 30px;flex-wrap:wrap;border-top:2px solid var(--ink);padding:clamp(16px,2vw,30px) 0}
-#sq dd{max-width:17em}
-#sq dt{font:900 clamp(62px,10.5vw,168px)/1 var(--serif)}#sq dd{margin:0;font-size:clamp(23px,2.7vw,40px);font-weight:300}
-</style>
-
-<style>
-#bring{background:var(--cream);padding-block:clamp(80px,10vw,150px)}
-#bring ol{list-style:none;margin:clamp(24px,3vw,44px) 0;padding:0;border-bottom:2px solid var(--ink)}
-#bring li{border-top:2px solid var(--ink);padding:clamp(16px,1.8vw,28px) 0;font:900 clamp(38px,6.4vw,100px)/1.05 var(--serif);color:var(--olive)}
-#bring p{font-size:clamp(21px,2.1vw,31px);line-height:1.4;max-width:27em}
-</style>
-<section id="bring"><div class="w"><h2 class="big">תביאי&nbsp;איתך:</h2><ol><li>הודעה קולית.</li><li>משהו שכתבת.</li><li>שאלה שלקוחות תמיד שואלות&nbsp;אותך.</li></ol></div></section>
-<style>
-#camp{position:relative;height:520vh;background:var(--deep)}
-#cpin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:clamp(24px,4.5svh,48px) max(20px,4vw) clamp(20px,3.5svh,36px);background:var(--olive);color:var(--cream);transition:background-color .16s linear}
-#ctop{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:flex-start;gap:30px}
-#cday{font:900 clamp(26px,3.6vw,56px)/1.05 var(--serif);white-space:nowrap;margin-top:58px}
-#clk{display:block;width:min(46vw,68svh);aspect-ratio:97/30;direction:ltr}
-#cmid{align-self:center}
-#cw{font:900 min(23.5vw,37svh)/1.06 var(--serif);letter-spacing:0;white-space:nowrap;margin-inline-start:-.03em}
-#cw .c{display:inline-block;overflow:hidden;vertical-align:top;padding:.09em 0 .06em}#cw .c i{display:inline-block;font-style:normal}
-#cl{font:300 clamp(20px,2vw,31px)/1.32 var(--serif);max-width:44em;margin-top:.3em;min-height:2.6em}
-#crail{display:flex;gap:6px 34px;flex-wrap:wrap;font:800 clamp(17px,1.7vw,25px)/1.3 var(--serif);border-top:2px solid;padding-top:16px;position:relative}
-#crail::before{content:"";position:absolute;inset-block-start:-7px;inset-inline-start:0;width:calc(var(--g,0)*100%);height:12px;background:currentColor;}
-#crail span{opacity:.38;transition:opacity .25s}#crail span.on{opacity:1}
-#crail small{font-weight:300;font-size:15px;margin-inline-start:auto;align-self:center}
-@media(max-width:760px){#camp{height:500vh}#cpin{padding-top:78px}#ctop{flex-direction:column;gap:16px}#clk{width:100%;aspect-ratio:69/22}#cday{order:2;font-size:30px;margin-top:0}#cw{font-size:min(26vw,24svh)}#cl{font-size:19px;margin-top:.4em}#crail{gap:2px 18px;font-size:17px}#crail small{margin:0;width:100%;font-size:14px}}
-</style>
-<section id="camp" aria-labelledby="camph"><h2 class="sr" id="camph">בוטקאמפ של 24 שעות</h2><ol class="sr" id="csr"></ol>
-<div id="cpin" aria-hidden="true"><div id="ctop"><div id="cday"></div><canvas id="clk"></canvas></div><div id="cmid"><div id="cw"></div><div id="cl"></div></div>
-<div id="crail"><span>אווטאר מדבר</span><span>סרטון ראשון</span><span>עוזרת AI</span><small>השעות עוד עשויות להשתנות.</small></div></div></section>
-<section id="sq"><div class="w"><dl><div class="x"><dt dir="ltr">SHE²</dt><dd>השיטה.</dd></div><div class="x"><dt dir="ltr">I AM²</dt><dd>הרגע שבו את נותנת לייצוג הדיגיטלי שלך שם וקול&nbsp;משלה.</dd></div></dl></div></section>
-<style>
-#make{background:var(--lilac);padding-block:clamp(70px,9vw,130px);}
-#make .l{font-size:clamp(20px,2vw,26px);max-width:640px;margin:20px 0 clamp(34px,4vw,56px)}
-#made{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:stretch}
-#talk{list-style:none;margin:0;padding:0}
-#talk li{display:grid;grid-template-columns:4.2em minmax(0,1fr) minmax(0,1.35fr);gap:6px 2.4vw;padding:clamp(20px,2.2vw,32px) 0;border-top:2px solid var(--ink);font-size:clamp(19px,1.6vw,23px);line-height:1.45}
-#talk li:last-child{border-bottom:2px solid var(--ink)}#talk h3{font-size:1em;line-height:1.45;font-weight:400}#talk .y{font-weight:900}
-#talk .hd{padding:0 0 12px;border:0;font-size:17px}
-#made .v{background:var(--deep);color:var(--cream);overflow:hidden;position:relative;min-height:480px;padding:30px;display:flex;align-items:flex-end}
-#made .v canvas{position:absolute;inset:0;width:100%;height:100%}#made .v p{position:relative;font-weight:800;font-size:clamp(25px,2.3vw,34px);line-height:1.25}
-@media(max-width:760px){#made{grid-template-columns:minmax(0,1fr)}#made .v{min-height:380px;order:-1}#talk li{grid-template-columns:3.6em minmax(0,1fr)}#talk .t{grid-column:2}#talk .hd{display:none}}
-</style>
-
-<style>
-#who{background:var(--deep);color:var(--cream);padding-block:clamp(90px,11vw,170px) clamp(110px,13vw,200px);overflow:hidden}
-#who h2{font-size:clamp(34px,4.6vw,66px)}
-
-#who .me{font:900 clamp(78px,16.5vw,250px)/1.02 var(--serif);letter-spacing:.01em;margin-top:clamp(18px,2vw,30px)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-
-</style>
-<section id="who"><div class="w"><h2>מה היית עושה עם החיים שלך, אילו יכולת להיות בשני מקומות בו&nbsp;זמנית?</h2><p class="me">לחלום.<br>להחליט.<br>להוביל.</p></div></section>
-
-<style>
 #host{background:var(--olive);color:var(--cream);padding-block:clamp(80px,10vw,150px)}#faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:34px 6vw}
-#host p{font:300 clamp(21px,1.75vw,25px)/1.5 var(--serif)}#host article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px 6vw;align-items:center}#host article+article{margin-top:clamp(70px,8vw,120px);grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}#host article+article img{order:-1}#host img{order:2;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block}#host .big{font-size:clamp(42px,5vw,72px);margin-bottom:20px}@media(max-width:760px){#host article,#host article+article{grid-template-columns:minmax(0,1fr)}#host img{order:-1}}#host p+p{margin-top:16px}#host .ld{font-weight:700;font-size:clamp(24px,2.2vw,32px);line-height:1.3;color:var(--lilac)}#host .d{font-size:clamp(18px,1.5vw,21px);margin-top:18px}#host .d b{font-weight:800}
-#faq{padding-block:clamp(80px,10vw,150px)}#faq details{border-top:1.5px solid var(--ink);padding:20px 0}#faq summary{font:700 clamp(24px,2.4vw,32px)/1.2 var(--serif);cursor:pointer;min-height:44px}#faq p{padding-top:8px}
+#host p{font:400 clamp(20px,1.6vw,24px)/1.65 var(--serif)}#host article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px 6vw;align-items:center}#host article+article{margin-top:clamp(70px,8vw,120px);grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}#host article+article img{order:-1}#host img{order:2;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block}#host .big{font-size:clamp(42px,5vw,72px);margin-bottom:20px}@media(max-width:760px){#host article,#host article+article{grid-template-columns:minmax(0,1fr)}#host img{order:-1}}#host p+p{margin-top:16px}#host .ld{font-weight:700;font-size:clamp(24px,2.2vw,32px);line-height:1.3;color:var(--lilac)}#host .d{font-size:clamp(18px,1.5vw,21px);margin-top:18px}#host .d b{font-weight:800}
+#faq{padding-block:clamp(80px,10vw,150px)}#faq details{border-top:1.5px solid var(--ink);padding:20px 0}#faq summary{font:700 clamp(24px,2.4vw,32px)/1.2 var(--serif);cursor:pointer;min-height:44px}#faq p{padding-top:10px;font-size:clamp(19px,1.5vw,22px);line-height:1.65;font-weight:400}
 #end{position:relative;background:var(--deep);color:var(--cream);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
 #gl2{position:absolute;inset:0;width:100%;height:100%}#end .w{position:relative;width:100%;padding-bottom:34px}
 #end .big{font-size:clamp(40px,5vw,72px)}#faq .big{font-size:clamp(42px,5vw,72px)}
 #end .r{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;margin-top:26px;font-size:20px}#end footer{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:space-between;margin-top:56px;font-size:16px}
 </style>
 <style>
+#own{background:var(--cream);padding-block:clamp(80px,9vw,140px)}#own .big+p{margin-top:22px}#own .rws{margin-top:clamp(36px,4vw,60px)}
+#letter,#camp{background:var(--cream);padding-block:clamp(80px,9vw,140px)}#out,#bring{padding-block:clamp(80px,9vw,140px)}
+#letter .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:30px 6vw;align-items:start}#letter h2{color:var(--olive)}
+#letter .ld{margin-block:1.1em}#out{background:var(--lilac)}#out .big+p,#camp .big+p,#bring .big+p{margin-top:22px}#out .rws,#camp .rws,#bring .rws{margin-top:clamp(36px,4vw,60px)}
+#bring{background:var(--cream);padding-bottom:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#sq{background:var(--deep);color:var(--cream);padding-block:clamp(80px,10vw,150px)}#sq h2 span{color:var(--gold)}#sq .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:30px 6vw;align-items:start}
+@media(max-width:760px){#letter .g,#sq .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="letter" class="rd"><div class="w g"><h2 class="big">איך מלמדים אווטאר לדבר בקול&nbsp;שלך?</h2><div>
+<p>זו השאלה שנפתח בה את הבוטקאמפ. והתשובה שלנו לא מתחילה במחשב. היא מתחילה סביב שולחן אחד,&nbsp;בהקשבה.</p>
+<p>מה את יודעת היום, שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין? איך את מספרת סיפור, ומה מצחיק אותך? אלה הדברים שאנשים מחפשים כשהם בוחרים דווקא בך. כדי שייצוג דיגיטלי יישמע כמוך, צריך קודם לזקק&nbsp;אותם.</p>
+<p class="ld">לכן אנחנו עובדות פנימה והחוצה. קודם מבינות מה כל כך שלך, ורק אז נותנות לזה פנים&nbsp;וקול.</p>
+<p>אווטאר הוא דמות דיגיטלית שנראית ונשמעת כמוך. את מחליטה מה היא תגיד, והיא אומרת את זה בסרטון, בפנים ובקול שלך. לצידה תבני עוזרת AI: עוזרת אישית שכותבים לה בשפה רגילה, והיא לומדת את הדרך שבה את עובדת ומסייעת לך בעבודה&nbsp;עצמה.</p>
+<p>לא צריך רקע טכני. צריך לבוא עם מה שכבר יש לך: ניסיון, דעה, לקוחות, וסיפור&nbsp;לספר.</p></div></div></section>
+<section id="out" class="rd"><div class="w"><h2 class="big">עם מה את&nbsp;יוצאת?</h2><p>עם שלושה דברים שעובדים, ושנשארים איתך גם אחרי שחוזרים&nbsp;הביתה.</p><div class="rws">
+<div class="rw"><h3>אווטאר&nbsp;מדבר</h3><div><p>בפנים ובקול שלך, במילים שלך ועם ההומור שלך. את בוחרת מה הוא יגיד, ומה יישאר לשיחה אישית&nbsp;איתך.</p><p>הבחירה הזאת היא לב העניין. את ההסבר שנתת כבר מאות פעמים אפשר להפקיד בידיו. את השיחות שבהן צריך אותך באמת, את שומרת&nbsp;לעצמך.</p></div></div>
+<div class="rw"><h3>סרטון ראשון&nbsp;לעסק</h3><div><p>תשובה לשאלה אמיתית של לקוחה, ערוכה ומוכנה&nbsp;לאישורך.</p><p>אנחנו מתחילות מהשאלה שלקוחות תמיד שואלות אותך, כי את התשובה עליה את מכירה בעל פה. ככה תוכלי להתרכז בדבר אחד: האם זו באמת&nbsp;את.</p></div></div>
+<div class="rw"><h3>עוזרת AI לעסק&nbsp;שלך</h3><div><p>נלמד אותה להכיר את הדרך שבה את עובדת, ונבחר משימה אחת שתוכלי להעביר אליה כבר&nbsp;השבוע.</p><p>רק אחת, בכוונה. אמון נבנה לאט: את רואה איך היא עובדת, מתקנת, מחליטה מה נשאר בידיים שלך, ואז מוסיפה&nbsp;עוד.</p></div></div>
+</div></div></section>
+<section id="bring" class="rd"><div class="w"><h2 class="big">זה מתחיל עוד&nbsp;בבית</h2><p>תביאי איתך שלושה דברים קטנים. מהם נבנה את כל&nbsp;השאר.</p><div class="rws">
+<div class="rw"><h3>הודעה&nbsp;קולית</h3><div><p>כזאת ששלחת לחברה או ללקוחה. שם את מדברת בטבעיות, בלי לחשוב איך את&nbsp;נשמעת.</p></div></div>
+<div class="rw"><h3>פוסט&nbsp;שאהבת</h3><div><p>או כל דבר אחר שכתבת והרגשת שהוא את. דרכו נבין אילו מילים את בוחרת כשיש לך זמן&nbsp;לבחור.</p></div></div>
+<div class="rw"><h3>שאלה של&nbsp;לקוחות</h3><div><p>זו שתמיד שואלות אותך, שוב ושוב. התשובה עליה תהיה הסרטון הראשון של האווטאר&nbsp;שלך.</p></div></div>
+</div></div></section>
+<section id="camp" class="rd"><div class="w"><h2 class="big">יומיים ולילה אחד&nbsp;במעבדה</h2><p>אנחנו קוראות לזה מעבדה, כי כאן מנסות, טועות, צוחקות ומדייקות. זה הסיפור של היומיים האלה, מהבוקר הראשון ועד הרגע שבו את יוצאת&nbsp;בריבוע.</p><div class="rws">
+<div class="rw"><div><small>בבוקר הראשון</small><h3>להקשיב</h3></div><div><p>סביב שולחן אחד, כל אחת משמיעה הודעה קולית שהביאה מהבית. לפעמים דווקא מי שפוגשת אותך בפעם הראשונה שומעת מיד מה כל כך מיוחד בדרך שבה את מספרת&nbsp;סיפור.</p><p>כל אחת מספרת על עצמה, על הדרך שלה ועל מה שהיא רוצה עכשיו. כך את מתחילה להכיר את הקול שלך דרך האוזניים של נשים&nbsp;אחרות.</p></div></div>
+<div class="rw"><div><small>לקראת הצהריים</small><h3>לזקק</h3></div><div><p>מה את יודעת היום שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין? מתוך מה שכתבת, אמרת ויצרת נבחר את המילים ואת הרעיונות שתרצי לתת לאווטאר&nbsp;שלך.</p><p>את החלק הזה מובילה מיכל. יחד נבין מה כל כך שלך, מה את רוצה שהאווטאר יידע לייצג, ואיפה את רוצה להמשיך לענות&nbsp;בעצמך.</p></div></div>
+<div class="rw"><div><small>אחר הצהריים</small><h3>ליצור</h3></div><div><p>מקליטות, מצלמות, כותבות. ואז, בפעם הראשונה, את פוגשת את האווטאר שלך על&nbsp;המסך.</p><p>יש משפט שבחיים לא היית אומרת ככה? עוצרות ומדייקות. עדי איתך לאורך כל הדרך, ומתרגמת את מה שבחרת לפנים, לקול ולסרטון&nbsp;ראשון.</p></div></div>
+<div class="rw"><div><small>סביב השולחן, בערב</small><h3>לנשום</h3></div><div><p>מכינות יחד ארוחת ערב ממה שהגיע הבוקר מהשוק. אחר כך מדורה, שיחות וזמן&nbsp;לעצמך.</p><p>זה לא שיעור בישול. זה הזמן שבו הידיים עסוקות, הראש נרגע, ומה שקרה במשך היום מתחיל לשקוע. ואז לילה של&nbsp;מנוחה.</p></div></div>
+<div class="rw"><div><small>למחרת בבוקר</small><h3>לנסות</h3></div><div><p>חוזרות לשאלה של הלקוחה. עכשיו האווטאר שלך עונה לה בסרטון. את צופה, מתקנת ומחליטה אם זו התשובה שהיית שולחת&nbsp;בעצמך.</p><p>מזהה את עצמך? מוכנה לעמוד מאחורי התשובה? מכאן ממשיכות אל העסק: איך מפרסמות את הסרטון, ואיך העוזרת החדשה נכנסת לשגרת&nbsp;היום.</p></div></div>
+</div></div></section>
+<section id="sq" class="rd"><div class="w g"><h2 class="big">נכנסת אחת.<br>יצאת&nbsp;<span>בריבוע.</span></h2><div>
+<p class="ld">את אותה אישה, עם אותו ידע ואותו לב, ועם עוד דרך להגיע אל מי שצריכה&nbsp;אותך.</p>
+<p>לא התחלפת, ואף אחת לא תפסה את מקומך. פשוט יש לך עכשיו ייצוג דיגיטלי שיודע לדבר בקולך, ועוזרת שיודעת איך את&nbsp;עובדת.</p>
+<p>ומה תעשי עם הזמן שהתפנה? אולי תחלמי על הדבר הבא. אולי סוף סוף תחליטי. אולי תובילי משהו גדול&nbsp;יותר.</p>
+<p>אנחנו כבר מדמיינות שתי נשים נפגשות שבוע אחרי הבוטקאמפ ושואלות זו את זו: ״נו, מה הריבוע שלך כבר יודע&nbsp;לעשות?״</p></div></div></section>
+
+<style>
 #duo{position:relative;height:230vh;background:var(--deep);color:var(--cream)}
-.ph{position:sticky;top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:100vh;height:100svh;overflow:hidden}
+.ph{position:sticky;top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:100vh;height:100lvh;overflow:hidden}
 .ph .im{position:relative;order:2}.ph img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
 .ph .tx{display:grid;align-items:center;padding:60px max(20px,5vw)}.ph .tx>div{grid-area:1/1}
-.ph h2{font-size:clamp(42px,5.4vw,88px)}.ph p{font-size:clamp(20px,1.7vw,25px);max-width:480px;margin-top:20px}
+.ph h2{font-size:clamp(42px,5.4vw,88px)}.ph p{font-size:clamp(20px,1.7vw,25px);line-height:1.55;font-weight:400;max-width:480px;margin-top:20px}
 .ph .b h2{font-size:clamp(34px,4.6vw,76px)}.ph .b{opacity:0;transition:opacity .7s ease}.ph .tx .a{transition:opacity .35s ease .35s}.ph .tx .b{transition:opacity .35s ease}
 #duo.on .b{opacity:1}#duo.on .tx .a{opacity:0;transition-delay:0s}#duo.on .tx .b{transition-delay:.35s}
-@media(max-width:760px){.ph{display:block}.ph .im{position:absolute;inset:0}.ph .im::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(36,21,63,.88) 72%)}.ph .tx{position:absolute;inset:auto 0 0;align-items:end;padding:0 22px 34px;color:#FBF5EC}.ph h2{font-size:11vw}.ph .b h2{font-size:10vw}.ph p{font-size:18px;margin-top:10px}}
+@media(max-width:760px){.ph{display:block}.ph .im{position:absolute;inset:0}.ph .im::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(36,21,63,.88) 72%)}.ph .tx{position:absolute;inset:auto 0 0;align-items:end;padding:0 22px calc(100lvh - 100svh + 34px);color:#FBF5EC}.ph h2{font-size:11vw}.ph .b h2{font-size:10vw}.ph p{font-size:18px;margin-top:10px}}
 @media(prefers-reduced-motion:reduce){.ph .a,.ph .b,#duo.on .a,#duo.on .b{transition:none!important}}
 </style>
-<section id="duo"><div class="ph"><div class="im"><img class="a" src="img/table.jpg" alt="נשים צוחקות סביב שולחן ארוך בחצר וילה, ואחת מהן מגישה קערת ירקות צלויים" style="object-position:50% 40%"><img class="b" src="img/together.jpg" alt="מיכל אנסקי ועדי קריאף יושבות גב אל גב ליד הבריכה בשעת שקיעה" style="object-position:50% 38%"></div><div class="tx"><div class="a"><h2>שולחן אחד.<br>המון&nbsp;חיבורים.</h2></div><div class="b"><h2>מי&nbsp;איתך&nbsp;במעבדה?</h2><p>מיכל אנסקי ועדי קריאף, איתך לאורך כל&nbsp;הדרך.</p></div></div></div></section>
+<section id="duo"><div class="ph"><div class="im"><img class="a" src="img/table.jpg" alt="נשים צוחקות סביב שולחן ארוך בחצר וילה, ואחת מהן מגישה קערת ירקות צלויים" style="object-position:50% 40%"><img class="b" src="img/together.jpg" alt="מיכל אנסקי ועדי קריאף יושבות גב אל גב ליד הבריכה בשעת שקיעה" style="object-position:50% 38%"></div><div class="tx"><div class="a"><h2>שולחן אחד.<br>המון&nbsp;חיבורים.</h2><p>הנשים שיושבות לידך הן חלק מהתהליך. הן שומעות בך דברים שאת כבר לא שמה לב אליהם, ואת שומעת&nbsp;בהן.</p></div><div class="b"><h2>מי&nbsp;איתך&nbsp;במעבדה?</h2><p>מיכל אנסקי ועדי קריאף, איתך לאורך כל&nbsp;הדרך.</p></div></div></div></section>
 <section id="host"><div class="w"><article><img src="img/michal.jpg" alt="מיכל אנסקי בחצר הווילה, בשמלה ירוקה" loading="lazy"><div><h2 class="big">מיכל אנסקי</h2><div><p class="ld">יש לה כישרון נדיר: לקחת רעיון, ולהפוך אותו למקום שכולן רוצות להיות&nbsp;בו.</p>
 <p>היא הקימה עם שותפים את שוק האיכרים בנמל תל אביב, והביאה את החקלאים ישר אל לב&nbsp;העיר.<br>הייתה שופטת במאסטר שף, כתבה על אוכל, ועלתה לבמה מול אלפי&nbsp;נשים.</p>
-<p>היום היא ממייסדות קהילת נשות <span style="white-space:nowrap">ה-AI</span> של ישראל, עם יותר מאלף נשים שלומדות לעבוד&nbsp;אחרת.<br>והיא חיה את זה בעצמה: מרים, עוזרת <span style="white-space:nowrap">ה-AI</span> שלה, מנסחת מיילים בלילה, ומיכל מאשרת אותם&nbsp;בבוקר.</p></div></div></article><article><img src="img/adi.jpg" alt="עדי קריאף בחצר הווילה, בחליפה בצבע לילך" loading="lazy"><div><h2 class="big">עדי קריאף</h2><div><p>מייסדת AI Flow, מרצה ומנחת סדנאות בינה מלאכותית לרשויות, למוסדות חינוך ולארגונים&nbsp;מקצועיים.<br>הופכת כלים מורכבים לפשוטים, גם למי שבאה בלי רקע&nbsp;טכני.</p></div></div></article></div></section>
+<p>היום היא מובילה, יחד עם שותפים, את קהילת נשות <span style="white-space:nowrap">ה-AI</span> של ישראל, עם כ-1,200 נשים שלומדות לעבוד&nbsp;אחרת.<br>והיא חיה את זה בעצמה: מרים, עוזרת <span style="white-space:nowrap">ה-AI</span> שלה, מנסחת מיילים בלילה, ומיכל מאשרת אותם&nbsp;בבוקר.</p>
+<p>איך בוחרים מתוך כל מה שעשית, למדת ואספת את מה שראוי שייצג אותך? מיכל תוביל את החלק הזה, ותראה איך היא מחליטה מה להעביר לעוזרת <span style="white-space:nowrap">ה-AI</span> שלה ומה נשאר בידיים&nbsp;שלה.</p></div></div></article><article><img src="img/adi.jpg" alt="עדי קריאף בחצר הווילה, בחליפה בצבע לילך" loading="lazy"><div><h2 class="big">עדי קריאף</h2><div><p>מייסדת AI Flow, מרצה ומנחת סדנאות בינה מלאכותית לרשויות, למוסדות חינוך ולארגונים&nbsp;מקצועיים.<br>הופכת כלים מורכבים לפשוטים, גם למי שבאה בלי רקע&nbsp;טכני.</p>
+<p>איך הופכים את הבחירות האלה לאווטאר שאפשר לראות ולשמוע? עדי תלווה אותך מההקלטה הראשונה ועד לסרטון שלך, ותבנה איתך עוזרת AI למשימות היומיום&nbsp;בעסק.</p></div></div></article></div></section>
+<section id="own" class="rd"><div class="w"><h2 class="big">הפנים שלך. הקול&nbsp;שלך.<br>ההחלטות&nbsp;שלך.</h2><p>כשיוצרים דמות שנראית ונשמעת כמוך, חשוב לדעת מי שולט בה. אצלנו התשובה&nbsp;פשוטה:&nbsp;את.</p><div class="rws"><div class="rw"><h3>מי מחליטה מה היא&nbsp;אומרת?</h3><div><p>רק את. האווטאר נבנה בחשבון על שמך, והוא אומר רק טקסט שאת כתבת או אישרת. שום סרטון לא מתפרסם לפני שצפית בו&nbsp;ואמרת&nbsp;כן.</p></div></div><div class="rw"><h3>ומה קורה אחרי&nbsp;הבוטקאמפ?</h3><div><p>האווטאר והעוזרת נשארים אצלך. נראה לך איפה הפנים והקול שלך שמורים, איך משנים אותם ואיך מוחקים אותם אם תחליטי&nbsp;שזהו.</p></div></div><div class="rw"><h3>כמה זה עולה&nbsp;בהמשך?</h3><div><p>כדי להמשיך להשתמש בכלים צריך מנוי אצל החברות שמפעילות אותם. לפני שתשלמי על הבוטקאמפ תקבלי מאיתנו רשימה מסודרת: אילו כלים, כמה כל אחד עולה היום, ועל מה אפשר&nbsp;לוותר.</p></div></div></div></div></section>
 
 <style>
 #apply{background:var(--cream);color:var(--ink);padding-block:clamp(80px,10vw,150px)}
-#apply .lim{font-size:clamp(50px,10.4vw,170px);line-height:.98;color:var(--olive)}#apply .lim2{font:900 clamp(30px,5vw,80px)/1.05 var(--serif);margin-top:.35em;max-width:none}
-#apply .l{font-size:clamp(22px,2.3vw,34px);line-height:1.35;margin-top:clamp(28px,3vw,46px);max-width:26em}
-#apply .st{list-style:none;padding:0;margin:clamp(36px,4vw,64px) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.4vw}#apply .st li{border-top:2px solid var(--ink);padding:16px 0 26px;font-size:clamp(18px,1.5vw,22px);line-height:1.4}#apply .st b{display:block;font:900 clamp(27px,2.7vw,42px)/1.1 var(--serif);margin-bottom:8px}
+#apply .lim{font-size:clamp(44px,6.4vw,98px);line-height:1.02;color:var(--olive)}#apply .lim2{font:900 clamp(27px,3.2vw,48px)/1.1 var(--serif);margin-top:.35em;max-width:none}
+#apply .l{font-size:clamp(21px,1.8vw,27px);line-height:1.65;font-weight:400;margin-top:clamp(28px,3vw,46px);max-width:26em}
+#apply .st{list-style:none;padding:0;margin:clamp(36px,4vw,64px) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.4vw}#apply .st li{border-top:2px solid var(--ink);padding:16px 0 26px;font-size:clamp(19px,1.45vw,22px);line-height:1.6;font-weight:400}#apply .st b{display:block;font:900 clamp(25px,2.1vw,33px)/1.15 var(--serif);margin-bottom:8px}
 #apply .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:50px 6vw;align-items:start}#apply h3{font-size:clamp(30px,3.6vw,54px);margin-bottom:.5em}
-#apply .fit{list-style:none;padding:0;margin:0;border-bottom:2px solid var(--ink)}#apply .fit li{border-top:2px solid var(--ink);padding:16px 0;font-size:clamp(20px,1.9vw,28px);line-height:1.3}
+#apply .fit{list-style:none;padding:0;margin:0;border-bottom:2px solid var(--ink)}#apply .fit li{border-top:2px solid var(--ink);padding:16px 0;font-size:clamp(19px,1.55vw,23px);line-height:1.6;font-weight:400}#apply .fit b{font-weight:800}
 #apply form{background:var(--deep);color:var(--cream);padding:clamp(24px,3vw,46px)}#apply label{display:block;font-weight:700;font-size:19px;margin-bottom:22px}
 #apply input,#apply select,#apply textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;background:transparent;color:var(--cream);border:0;border-bottom:2px solid var(--cream);border-radius:0;font:300 20px/1.4 var(--serif);padding:10px 0;min-height:48px}#apply option{color:#24153F;background:#FBF5EC}#apply textarea{min-height:84px;resize:vertical}
 #apply :is(input,select,textarea):focus-visible{outline:3px solid var(--gold);outline-offset:4px}#apply form small{display:block;font-size:16px;line-height:1.45;margin-top:16px}
 @media(max-width:760px){#apply .st{grid-template-columns:minmax(0,1fr)}#apply .two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="apply"><div class="w"><h2 class="lim">מספר המקומות<br>מוגבל.</h2><p class="lim2">באישור אישי&nbsp;בלבד.</p>
-<p class="l">את הקבוצה אנחנו בוחרות&nbsp;אישית.<br>הגשת מועמדות עדיין לא מבטיחה&nbsp;מקום.</p>
-<ol class="st"><li><b>מגישה.</b>חמש שאלות&nbsp;קצרות.</li><li><b>נפגשות.</b>שיחת היכרות אחת, כדי להבין איפה את&nbsp;היום.</li><li><b>מקבלת תשובה.</b>אישור אישי, או המלצה על צעד שמתאים לך&nbsp;יותר.</li><li><b>נכנסת.</b>רק אחרי האישור משלמת, והמקום&nbsp;שלך.</li></ol>
-<div class="two"><div><h3>מה אנחנו&nbsp;בודקות?</h3><ul class="fit"><li>יש לך עסק פעיל, עם&nbsp;לקוחות.</li><li>יש לך מה&nbsp;להגיד.</li><li>את מוכנה להקליט, להצטלם&nbsp;ולדייק.</li><li>את פנויה לכל&nbsp;השעות.</li><li>הרמה שלך מתאימה לקצב של&nbsp;הקבוצה.</li></ul></div>
+<p class="l">זו קבוצה אינטימית, וכל אישה שיושבת סביב השולחן משפיעה על מה שקורה בו. לכן אנחנו בוחרות את המשתתפות אחת אחת, אחרי שיחת היכרות. הגשת מועמדות עדיין לא מבטיחה&nbsp;מקום.</p>
+<ol class="st"><li><b>מגישה מועמדות</b>עונה על חמש שאלות קצרות, כדי שנכיר אותך ואת העסק&nbsp;שלך.</li><li><b>מדברות</b>שיחת היכרות אישית. נבין איפה את היום, ומה את מחפשת&nbsp;עכשיו.</li><li><b>מקבלת תשובה</b>אם זה מתאים, נאשר. אם עדיין לא, נגיד לך בכנות ונמליץ על צעד שמתאים לך&nbsp;יותר.</li><li><b>שומרת מקום</b>רק אחרי האישור משלמת, והמקום&nbsp;שלך.</li></ol>
+<div class="two"><div><h3>מה אנחנו&nbsp;בודקות?</h3><ul class="fit"><li><b>עסק פעיל, עם לקוחות.</b> כדי שיהיה לנו על מה לעבוד, ולא רק&nbsp;בתיאוריה.</li><li><b>משהו להגיד.</b> ידע וניסיון שצברת, ושאת רוצה שיגיעו ליותר&nbsp;אנשים.</li><li><b>נכונות להיחשף.</b> נקליט, נצטלם ונדייק&nbsp;יחד.</li><li><b>יומיים פנויים.</b> התהליך בנוי ברצף, וכל חלק נשען על&nbsp;הקודם.</li><li><b>התאמה לקבוצה.</b> לא צריך להיות מומחית. אנחנו מרכיבות קבוצה שיכולה להתקדם&nbsp;יחד.</li></ul></div>
 <form id="af"><h3>המועמדות&nbsp;שלך</h3><label>שם מלא<input name="n" autocomplete="name" required></label><label>מה העסק שלך עושה?<input name="b" required></label><label>קישור לאתר או לעמוד שלך<input name="u" dir="auto" inputmode="url"></label><label>איפה את היום עם AI?<select name="l" required><option value="">לבחור</option><option>עוד לא התחלתי</option><option>משתמשת מדי פעם</option><option>עובדת איתו כל יום</option></select></label><label>מה היית רוצה שהייצוג הדיגיטלי שלך יעשה בשבילך?<textarea name="w" required></textarea></label>
 <a class="btn" id="as" href="https://wa.me/972524424449">לשליחת&nbsp;המועמדות</a><small>התשובות ייפתחו כהודעת וואטסאפ לעדי. שום דבר לא נשלח לפני שתלחצי על שליחה&nbsp;שם.</small></form></div></div></section>
 <style>
@@ -186,33 +156,34 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 #sum{font:900 clamp(84px,12.2vw,185px)/.95 var(--serif);letter-spacing:.01em;display:flex;align-items:baseline;gap:.12em}#sum small{font-size:.38em}
 #was{font-size:clamp(22px,2.4vw,32px);min-height:1.6em}
 #price .r{display:flex;flex-direction:column;align-items:flex-start;gap:20px;font-size:21px}#price .big{margin-bottom:.25em}#price h3{font-size:clamp(30px,3.2vw,46px)}
-.inc{margin-top:clamp(60px,7vw,110px)}.inc .wy{font-size:clamp(21px,2.1vw,31px);line-height:1.4;max-width:27em;margin-top:.5em}#price .inc>h3{font-size:clamp(42px,5vw,72px)}
+.inc{margin-top:clamp(60px,7vw,110px)}.inc .wy{font-size:clamp(20px,1.7vw,25px);line-height:1.65;font-weight:400;max-width:33em;margin-top:.5em}#price .inc>h3{font-size:clamp(42px,5vw,72px)}
 .inc dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2.4vw;margin:clamp(34px,4vw,60px) 0}.inc dl div{display:flex;flex-direction:column}.inc dt{font:900 clamp(74px,10vw,150px)/.9 var(--serif);color:var(--olive)}.inc dd{margin:8px 0 0;font-size:clamp(20px,1.9vw,28px);font-weight:700}
 .inc ol,.inc ul{list-style:none;padding:0;margin:0;display:grid;gap:0 2.4vw}.inc ol{grid-template-columns:repeat(4,minmax(0,1fr))}.inc ul{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
-.inc li{border-top:2px solid var(--ink);padding:16px 0 30px;font-size:clamp(18px,1.4vw,21px);line-height:1.45}.inc li p+p{margin-top:12px}.inc small{font-size:17px;line-height:1.35;display:block}.inc h4{font:900 clamp(28px,2.7vw,42px)/1.1 var(--serif);margin:14px 0 10px}.inc ul b{display:block;font:900 clamp(24px,2.1vw,32px)/1.2 var(--serif)}
+.inc li{border-top:2px solid var(--ink);padding:16px 0 30px;font-size:clamp(19px,1.4vw,21px);line-height:1.6;font-weight:400}.inc li p+p{margin-top:12px}.inc small{font-size:17px;line-height:1.35;display:block}.inc h4{font:900 clamp(28px,2.7vw,42px)/1.1 var(--serif);margin:14px 0 10px}.inc ul b{display:block;font:900 clamp(24px,2.1vw,32px)/1.2 var(--serif)}
 #price .btn{background:var(--ink);color:var(--cream)}
 @media(max-width:760px){#price .g,.inc ol,.inc ul{grid-template-columns:minmax(0,1fr)}.inc dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
 </style>
 <section id="price"><div class="w g"><div><h2 class="big">העלות</h2><div id="sum"><span id="num" dir="ltr">5,500</span><small>ש"ח</small></div><p style="font-size:clamp(24px,2.4vw,34px);font-weight:800;margin-bottom:10px">+&nbsp;מע"מ</p><p id="was">היום הראשון <span dir="ltr" style="white-space:nowrap">10:00-19:00</span>, למחרת&nbsp;<span dir="ltr" style="white-space:nowrap">8:00-15:00</span></p></div>
 <div class="r"><h3>קודם מתקבלות.<br>אחר כך&nbsp;משלמות.</h3><p>התשלום רק אחרי שאישרנו את המועמדות&nbsp;שלך.</p><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a></div></div>
-<div class="w inc"><h3>מה המחיר&nbsp;כולל?</h3><p class="wy">ארבע סדנאות מלאות, ולילה אחד ביחד.<br>את לא לומדת על AI. את בונה איתו את העסק שלך, ויוצאת מכל סדנה עם משהו&nbsp;שעובד.</p>
+<div class="w inc"><h3>מה המחיר&nbsp;כולל?</h3><p class="wy">יומיים מלאים של עבודה מעשית על העסק שלך, בקבוצה קטנה ועם שתי מנחות. ארבע הסדנאות בנויות זו על זו: קודם מלמדות את הבינה המלאכותית מי את, אחר כך נותנות לה פנים וקול, מוציאות אותה לעולם, ובסוף מכניסות אותה לעבודה. מכל סדנה את יוצאת עם משהו&nbsp;שעובד.</p>
 <dl class="nm"><div><dt>4</dt><dd>סדנאות</dd></div><div><dt>13</dt><dd>שעות&nbsp;עבודה</dd></div><div><dt>4</dt><dd>ארוחות</dd></div><div><dt>1</dt><dd>לילה&nbsp;במקום</dd></div></dl>
 <ol class="ws">
-<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">10:00-13:30</span></small><h4>סדנת&nbsp;קלוד</h4><p>מלמדות את Claude להכיר אותך: הקול, הידע והלקוחות&nbsp;שלך.</p><p><b>יוצאת עם:</b> עוזרת AI שמכירה את&nbsp;העסק.</p></li>
-<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">14:30-18:00</span></small><h4>סדנת&nbsp;אווטאר</h4><p>מקליטות, מצלמות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p><b>יוצאת עם:</b> אווטאר שמדבר בקול&nbsp;שלך.</p></li>
-<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">8:00-11:00</span></small><h4>הבמה&nbsp;שלך</h4><p>מהסרטון הראשון ועד לרשתות: פתיח שעוצר, כיתוב, התאמה לכל רשת&nbsp;והעלאה.</p><p><b>יוצאת עם:</b> סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li>
-<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">11:15-14:15</span></small><h4>שליטה&nbsp;בעסק</h4><p>מסדרות בעזרת AI את מה שמנהל אותך היום: לקוחות, משימות&nbsp;ומספרים.</p><p><b>יוצאת עם:</b> משימה קבועה אחת שכבר לא עלייך, ותמונה ברורה של&nbsp;העסק.</p></li></ol>
+<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">10:00-13:30</span></small><h4>סדנת&nbsp;קלוד</h4><p>קלוד (Claude) הוא כלי בינה מלאכותית שמדברים איתו בשפה רגילה. נלמד אותו להכיר אותך: את הקול, את הידע ואת הלקוחות שלך. זה הבסיס לכל מה שיבוא&nbsp;אחר&nbsp;כך.</p><p><b>יוצאת עם:</b> עוזרת AI שמכירה את&nbsp;העסק.</p></li>
+<li><small>היום הראשון<br><span dir="ltr" style="white-space:nowrap">14:30-18:00</span></small><h4>סדנת&nbsp;אווטאר</h4><p>מקליטות, מצלמות ונותנות לאווטאר שלך פנים וקול. ואז מקשיבות, מתקנות ומדייקות, עד שאת מזהה את עצמך על&nbsp;המסך.</p><p><b>יוצאת עם:</b> אווטאר שמדבר בקול&nbsp;שלך.</p></li>
+<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">8:00-11:00</span></small><h4>הבמה&nbsp;שלך</h4><p>סרטון שאף אחד לא רואה לא עוזר לעסק. נלמד איך פותחים סרטון כך שירצו להמשיך לצפות, מה כותבים לידו, ואיך מעלים אותו לרשתות שבהן הלקוחות&nbsp;שלך.</p><p><b>יוצאת עם:</b> סרטון מוכן לפרסום, ודרך להמשיך&nbsp;לבד.</p></li>
+<li><small>היום השני<br><span dir="ltr" style="white-space:nowrap">11:15-14:15</span></small><h4>שליטה&nbsp;בעסק</h4><p>לקוחות, משימות, מיילים ומספרים: כל מה שמנהל אותך היום. נסדר אותו יחד בעזרת העוזרת החדשה שלך, כדי שאת תחזרי לנהל&nbsp;אותו.</p><p><b>יוצאת עם:</b> משימה קבועה אחת שכבר לא עלייך, ותמונה ברורה של&nbsp;העסק.</p></li></ol>
 <ul class="ho"><li><b>לינה</b>לילה אחד&nbsp;במקום.</li><li><b>ארוחות</b>צהריים, ערב, בוקר&nbsp;וצהריים.</li><li><b>בין לבין</b>נשנושים, שתייה&nbsp;ואלכוהול.</li></ul></div></section>
 <section id="faq" class="w"><h2 class="big">לפני&nbsp;שאת&nbsp;אורזת</h2><div>
-<details open><summary>צריך לדעת AI?</summary><p>לא.<br>אנחנו שואלות על הרמה שלך כדי להרכיב קבוצה שמתקדמת&nbsp;יחד.</p></details>
-<details><summary>בוטקאמפ? זה קשוח?</summary><p>רק בקצב.<br>עובדות מרוכז, עוצרות לנשום ולאכול טוב, ואף אחת לא נשארת&nbsp;מאחור.</p></details>
-<details><summary>מה להביא?</summary><p>מחשב נייד, בגדים נוחים, הודעה קולית, משהו שכתבת ושאלה שלקוחות תמיד שואלות&nbsp;אותך.</p></details>
-<details><summary>ישנות שם?</summary><p>כן.<br>הלינה כלולה במחיר. פרטי המקום יפורסמו יחד עם&nbsp;התאריך.</p></details>
-<details><summary>איפה הווילה?</summary><p>כתבי לי בוואטסאפ ואשלח לך את&nbsp;הפרטים.</p></details></div></section>
+<details open><summary>מה זה בעצם&nbsp;אווטאר?</summary><p>דמות דיגיטלית שנראית ונשמעת כמוך. מצלמים ומקליטים אותך פעם אחת, ואחר כך את כותבת מה להגיד, והיא אומרת את זה בסרטון. שום דבר לא יוצא בשמך בלי שאישרת&nbsp;אותו.</p></details>
+<details><summary>צריך להבין במחשבים?</summary><p>לא. אם את יודעת לשלוח מייל והודעת וואטסאפ, יש לך מספיק כדי להתחיל. אנחנו שואלות על הרמה שלך רק כדי להרכיב קבוצה שיכולה להתקדם&nbsp;יחד.</p></details>
+<details><summary>בוטקאמפ? זה קשוח?</summary><p>רק בקצב. עובדות מרוכז, עוצרות לנשום ולאכול טוב, ואף אחת לא נשארת&nbsp;מאחור.</p></details>
+<details><summary>מה להביא?</summary><p>מחשב נייד, בגדים נוחים, הודעה קולית, פוסט שאהבת ושאלה שלקוחות תמיד שואלות&nbsp;אותך.</p></details>
+<details><summary>ישנות שם?</summary><p>כן. הלינה כלולה במחיר. פרטי המקום יפורסמו יחד עם&nbsp;התאריך.</p></details>
+<details><summary>מתי ואיפה?</summary><p>התאריך, המקום ומספר המשתתפות המדויק יפורסמו יחד, בקרוב. אם תגישי מועמדות, נעדכן אותך&nbsp;אישית.</p></details></div></section>
 <section id="end"><canvas id="gl2" aria-hidden="true"></canvas><div class="w"><h2 class="big" dir="ltr" style="text-align:right">Meet your<br>digital&nbsp;self.</h2>
 <div class="r"><a class="btn" href="#apply">להגשת&nbsp;מועמדות</a><span>מספר המקומות מוגבל, באישור אישי&nbsp;בלבד</span></div>
 <p style="font-size:15px;margin-top:40px">התמונות בדף הן&nbsp;להמחשה.</p>
-<footer style="margin-top:14px"><span dir="ltr">SHE² by Michal Anski &amp; Adi&nbsp;Krief</span><span>עדי קריאף, <a href="tel:+972524424449" dir="ltr">052-4424449</a></span></footer></div></section>
+<footer style="margin-top:14px"><span dir="ltr">SHE² by Michal Ansky &amp; Adi&nbsp;Krief</span><span>עדי קריאף, <a href="tel:+972524424449" dir="ltr">052-4424449</a></span></footer></div></section>
 
 <script>
 {
@@ -229,32 +200,6 @@ $('as').addEventListener('click',e=>{const f=$('af');if(!f.reportValidity()){e.p
 $('as').href='https://wa.me/972524424449?text='+encodeURIComponent(['היי עדי, זו המועמדות שלי ל-SHE²','שם: '+v('n'),'העסק: '+v('b'),v('u')&&'קישור: '+v('u'),'AI: '+v('l'),'מה הייצוג שלי יעשה: '+v('w')].filter(Boolean).join('\n'))});
 $('af').addEventListener('submit',e=>{e.preventDefault();$('as').click()});
 
-/* bootcamp: two days on a dot clock. [day, minutes, word, line, bg, fg, lit, outputs done] */
-const K=[[0,599,'24 שעות.','בואי ל־24 שעות במעבדה שלנו\nלבעלות\u00a0עסקים.','olive','cream','gold',0,'רגע לפני'],
-[1,600,'להקשיב.','פותחות בשאלה: איך מלמדים אווטאר לדבר בקול\u00a0שלך?\nסביב שולחן אחד, כל אחת משמיעה הודעה קולית שהביאה מהבית.\nלפעמים דווקא מי שפוגשת אותך בפעם הראשונה שומעת מיד מה כל כך מיוחד בדרך שבה את מספרת\u00a0סיפור.','deep','cream','gold',0,'בבוקר הראשון'],
-[1,720,'לזקק.','מה את יודעת היום שלקח לך שנים ללמוד? מה חשוב לך שכל לקוחה תבין?\nמתוך מה שכתבת, אמרת ויצרת נבחר את המילים והרעיונות שתרצי לתת לאווטאר\u00a0שלך.','olive','cream','gold',0,'לקראת הצהריים'],
-[1,870,'ליצור.','מקליטות, מצלמות, כותבות. ואז, בפעם הראשונה, את פוגשת את האווטאר שלך על\u00a0המסך.\nיש משפט שבחיים לא היית אומרת ככה? עוצרות\u00a0ומדייקות.','deep','cream','gold',1,'אחר הצהריים'],
-[1,1170,'לנשום.','מכינות יחד ארוחת ערב ממה שהגיע הבוקר\u00a0מהשוק.\nאחר כך מדורה, שיחות ולילה של\u00a0מנוחה.','olive','cream','gold',1,'בערב'],
-[2,480,'לנסות.','חוזרות לשאלה של הלקוחה. עכשיו האווטאר שלך עונה לה\u00a0בסרטון.\nהאם את מזהה את עצמך בתשובה, ומוכנה לעמוד\u00a0מאחוריה?','lilac','ink','ink',2,'למחרת בבוקר'],
-[2,900,'I\u00a0AM²','נכנסת אחת. יצאת\u00a0בריבוע.\nושבוע אחרי, תשאלו זו את זו: נו, מה הריבוע שלך כבר יודע\u00a0לעשות?','deep','cream','gold',3,'']];
-$('csr').innerHTML=K.map(k=>`<li>${k[0]?`יום ${k[0]}, ${(k[1]/60|0)}:${String(k[1]%60).padStart(2,'0')}. `:''}${k[2]} ${k[3]}</li>`).join('');
-let ki=-1,GM=null,cs=null,CT='',CK=null;
-const glyphs=em=>{const o={},q=8;for(const g of '0123456789:'){const w=Math.round(em*(g===':'?.3:.58)),h=Math.round(em*.8),c=document.createElement('canvas');c.width=w*q;c.height=h*q;const x=c.getContext('2d',{willReadFrequently:true});x.font=`900 ${em*q}px Heebo,Arial,sans-serif`;x.textAlign='center';x.fillText(g,w*q/2,h*q*.95);const d=x.getImageData(0,0,w*q,h*q).data,m=new Float32Array(w*h);for(let j=0;j<h*q;j++)for(let i=0;i<w*q;i++)m[(j/q|0)*w+(i/q|0)]+=d[(j*w*q+i)*4+3]/255/q/q;o[g]={w,h,m}}return o};
-const clock=(txt,k)=>{const c=$('clk'),r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),em=innerWidth<=760?26:37;if(!r.width)return;
-if(!GM||GM.em!==em||c.width!==Math.round(r.width*d)){GM={em,g:glyphs(em)};c.width=Math.round(r.width*d);c.height=Math.round(r.height*d);cs=null}
-const L=[...txt].map(g=>GM.g[g]),W=L.reduce((s,g)=>s+g.w,0),H=L[0].h;if(!cs)cs={v:new Float32Array(W*H),s:new Float32Array(W*H).map(()=>.1+Math.random()*.22)};
-let hot=0;if(CT!==txt||CK!==k||cs.m){const x=c.getContext('2d'),z=c.width/W;x.clearRect(0,0,c.width,c.height);let ox=0;const lit=new Path2D,dim=new Path2D;for(const g of L){for(let j=0;j<H;j++)for(let i=0;i<g.w;i++){const n=j*W+ox+i,t=g.m[j*g.w+i],a=calm.matches?1:cs.s[n];cs.v[n]+=(t-cs.v[n])*a;if(Math.abs(t-cs.v[n])>.01)hot=1;const v=cs.v[n],R=(.1+.4*Math.sqrt(v))*z,X=(ox+i+.5)*z,Y=(j+.5)*z,p=v>.12?lit:dim;p.moveTo(X+R,Y);p.arc(X,Y,R,0,6.284)}ox+=g.w}
-const rgb=n=>`rgb(${C[n]})`;x.globalAlpha=.32;x.fillStyle=rgb(k[5]);x.fill(dim);x.globalAlpha=1;x.fillStyle=rgb(k[6]);x.fill(lit);cs.m=hot;CT=txt;CK=k}};
-const setK=i=>{if(i===ki)return;const up=i>ki?1:-1;ki=i;const k=K[i],s=$('cpin').style;s.backgroundColor=`rgb(${C[k[4]]})`;s.color=`rgb(${C[k[5]]})`;$('cday').textContent=k[8];
-$('cl').style.whiteSpace='pre-line';$('cl').textContent=k[3];
-$('cw').replaceChildren(...k[2].split(' ').flatMap((w,j)=>[...(j?[document.createTextNode(' ')]:[]),...(/[\dA-Z]/.test(w)?[w]:[...w]).map(ch=>{const a=document.createElement('span'),b=document.createElement('i');a.className='c';b.textContent=ch;a.append(b);return a})]));{const w=$('cw');w.style.fontSize='';const z=w.parentElement.clientWidth*.985/w.scrollWidth;if(z<1)w.style.fontSize=parseFloat(getComputedStyle(w).fontSize)*z+'px'}
-if(!calm.matches){$('cw').querySelectorAll('i').forEach((b,j)=>b.animate([{transform:`translateY(${up*105}%)`},{transform:'none'}],{duration:420,delay:j*28,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}));$('cl').animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:380,delay:140,easing:'ease-out',fill:'backwards'})}
-$('crail').querySelectorAll('span').forEach((e,j)=>e.classList.toggle('on',j<k[7]))};
-const camp=r=>{const n=K.length,q=clamp(-r.top/(r.height-innerHeight))*(n-.001),i=q|0,f=ss(.45,1,q-i),k=K[i],e=K[i+1];setK(i);
-let m=k[1];if(e){const same=e[0]===k[0]||!k[0],to=same?e[1]:1380;m=k[1]+(to-k[1])*f}m=Math.floor(m+.001)%1440;
-clock(String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0'),k);$('crail').style.setProperty('--g',i?clamp((q-1)/(n-2)):0)};
-setK(0);
-
 /* shapes sampled from a drawing */
 const faceBody=new Path2D('M250 90C262 110 268 135 270 158C270 170 264 178 268 188C276 206 292 224 300 238C304 246 298 252 286 254C280 256 280 262 284 268C293 273 295 280 286 285C282 288 284 291 289 295C293 303 287 310 278 312C272 316 276 324 279 332C281 350 268 363 248 362C228 362 212 356 200 348C194 376 196 402 208 424C224 446 292 452 322 500L10 500C34 456 104 452 114 420C122 390 116 360 104 330C70 290 60 200 90 140C120 80 200 60 250 90Z');
 const hair=new Path2D('M252 92C228 100 206 128 204 158C202 186 190 200 178 214C172 236 176 262 166 286C154 316 132 336 104 338C64 306 34 236 52 160C70 84 150 44 206 54C230 60 246 74 252 92Z');
@@ -262,21 +207,6 @@ const bun=new Path2D('M88 78m-46 0a46 46 0 1 0 92 0a46 46 0 1 0-92 0Z');
 const sample=(w,h,draw,step)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d',{willReadFrequently:true});draw(x);const d=x.getImageData(0,0,w,h).data,o=[];for(let j=0;j<h;j+=step)for(let i=0;i<w;i+=step){const k=(j*w+i)*4;if(d[k+3]>120)o.push([i,j,d[k]>120?1:0])}return o};
 const face=x=>{x.fillStyle='#fff';x.fill(faceBody);x.fillStyle='#000';x.fill(hair);x.fill(bun);x.globalCompositeOperation='destination-out';x.lineWidth=5;x.lineCap='round';x.strokeStyle='#000';x.stroke(new Path2D('M238 192C248 198 258 198 264 194'));x.stroke(new Path2D('M232 170C244 162 256 162 266 166'));x.lineWidth=3.5;x.stroke(new Path2D('M266 288C274 290 280 289 286 287'));x.stroke(new Path2D('M100 60C120 80 110 100 80 112'));for(const p of ['M240 84C190 90 160 140 150 200C144 240 130 290 110 320','M214 66C150 80 110 140 104 210C100 250 100 290 104 326','M170 60C110 90 74 150 76 220'])x.stroke(new Path2D(p));x.globalCompositeOperation='source-over'};
 const P1=sample(330,500,face,2),P2=sample(330,500,face,7);
-
-/* what you leave with: one field of dots, five pictures */
-const NO=1500,OS=(()=>{const S=(f,st=8)=>sample(500,500,f,st),R=(x,a,b,w,h,c='#000')=>{x.fillStyle=c;x.fillRect(a,b,w,h)};
-const arr=[S(x=>{x.translate(85,0);face(x)}),
-S(x=>{[120,190,160,280,390].forEach((h,i)=>R(x,30+i*92,460-h,68,h,i===4?'#fff':'#000'))}),
-S(x=>{x.lineWidth=62;x.strokeStyle='#000';x.beginPath();x.arc(250,250,165,-1.1,4.1);x.stroke();x.fillStyle='#000';x.save();x.translate(250+165*Math.cos(4.1),250+165*Math.sin(4.1));x.rotate(4.1+Math.PI/2);x.beginPath();x.moveTo(0,-82);x.lineTo(98,0);x.lineTo(0,82);x.fill();x.restore();x.fillStyle='#fff';x.beginPath();x.arc(250,250,56,0,7);x.fill()}),
-S(x=>{R(x,105,10,290,480);x.clearRect(135,40,230,420);x.fillStyle='#fff';x.beginPath();x.moveTo(190,160);x.lineTo(335,250);x.lineTo(190,340);x.fill()}),
-Array.from({length:NO},(_,n)=>{const c=n%90,k=(n/90|0)%16;return [31+c%10*46+k%4*8,50+(c/10|0)*46+(k/4|0)*8,c%30===29?1:0]})];
-return [arr[0],arr[3],arr[2]].map(a=>Array.from({length:NO},(_,i)=>a[i*a.length/NO|0]))})();
-const od=Array.from({length:NO},()=>({x:Math.random()*500,y:Math.random()*500,s:.05+Math.random()*.09,c:0}));let oi=0;const ol=[...document.querySelectorAll('#ol li')];
-const setO=i=>{oi=i;ol.forEach((l,j)=>l.classList.toggle('on',j===i))};setO(0);
-const drawO=t=>{const c=$('oc'),r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width)return;const w=Math.round(r.width*d),h=Math.round(r.height*d);if(c.width!==w||c.height!==h){c.width=w;c.height=h}
-const x=c.getContext('2d'),k=Math.min(w*.9,h*(innerWidth<=760?.86:.74))/500,ox=(w-500*k)/2,oy=(h-500*k)/2,T=OS[oi],A=new Path2D,B=new Path2D,e=3*k;x.clearRect(0,0,w,h);
-for(let i=0;i<NO;i++){const p=od[i],q=T[i],a=calm.matches?1:p.s;p.x+=(q[0]-p.x)*a;p.y+=(q[1]-p.y)*a;const f=e*(1+.16*Math.sin(t*2+q[0]*.02+q[1]*.03)),X=ox+p.x*k,Y=oy+p.y*k,P=q[2]?A:B;P.moveTo(X+f,Y);P.arc(X,Y,f,0,6.284)}
-x.fillStyle=`rgb(${C.lilac})`;x.fill(B);x.fillStyle=`rgb(${oi?C.gold:C.cream})`;x.fill(A)};
 
 /* the twin on the video card */
 const drawTw=t=>{const c=$('tw'),r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width)return;if(c.width!==Math.round(r.width*d)){c.width=Math.round(r.width*d);c.height=Math.round(r.height*d)}const x=c.getContext('2d'),k=Math.min(r.width/360,r.height*.72/500)*d,ox=(c.width-330*k)/2,oy=r.height*.05*d;x.clearRect(0,0,c.width,c.height);for(let i=0;i<P2.length;i++){const [a,b,f]=P2[i],w=Math.sin(b*.03-t*1.6+a*.012),z=(3.4+w*1.5)*k;x.fillStyle=f?'#FBF5EC':(i*7)%10<3?'#F3CB55':'#CDB8F3';x.globalAlpha=(.68+w*.3)*clamp((470-b)/150);x.fillRect(ox+a*k-z/2,oy+b*k-z/2,z,z)}x.globalAlpha=1};
@@ -338,14 +268,13 @@ const ui=p=>{caps.forEach((c,i)=>{const o=i===0?1-ss(.12,.45,p):i===2?ss(1.58,1.
 const q=clamp(p,0,1.999),k=q|0,f=ss(.25,.8,q-k);$('pin').style.background=`rgb(${BG[k].map((v,i)=>Math.round(v+(BG[k+1][i]-v)*f))})`};
 const scroll=()=>{const h=innerHeight;
 $('bar').classList.toggle('up',scrollY<h*.55||$('end').getBoundingClientRect().top<h*.6);
-const mid=innerWidth<=760?h*.72:h*.5;let a=0;ol.forEach((l,j)=>{if(l.getBoundingClientRect().top<mid)a=j});if(a!==oi)setO(a)};
-addEventListener('scroll',scroll,{passive:true});addEventListener('resize',()=>{ki=-1;scroll()});scroll();
+};
+addEventListener('scroll',scroll,{passive:true});addEventListener('resize',scroll);scroll();
 const T0=performance.now();let endP=0;
 const tick=now=>{const t=calm.matches?8:(now-T0)/1000+8,h=innerHeight,a=$('stage').getBoundingClientRect(),b=$('end').getBoundingClientRect();
 if(a.bottom>0){const g=read();P=calm.matches?g:P+(g-P)*.11;if(Math.abs(g-P)>1.6)P=g;ui(P);F&&F(P,t,calm.matches?0:1-ss(500,2900,now-born))}
 if(b.top<h){G??=field($('gl2'),small?7000:13000,outro)||(()=>{});const g=ss(h,h*.15,b.top)*1.05;endP+=(g-endP)*.08;G(calm.matches?1.05:endP,t)}
-const cr=$('camp').getBoundingClientRect();if(cr.top<h&&cr.bottom>0&&born)camp(cr);
-const oq=$('ocw').getBoundingClientRect();if(oq.top<h&&oq.bottom>0)drawO(t);
+
 const v=$('tw')?.getBoundingClientRect()||{top:9e9,bottom:-9e9};if(v.top<h&&v.bottom>0)drawTw(t);
 requestAnimationFrame(tick)};
 requestAnimationFrame(tick);
